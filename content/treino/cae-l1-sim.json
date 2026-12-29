@@ -1,0 +1,123 @@
+{"parte":"cae-l1","conjuntos":[
+{"id":"cae-l1-21","titulo":"A swap, a talk and a volcano","blocos":[
+{"ctx":"You hear two friends talking about exchanging homes with strangers for a holiday.",
+"audio":[
+{"v":"M1","t":"So a family you'd never met had your house for a fortnight?"},
+{"v":"F2","t":"And we had theirs, by a lake. I'd been convinced they'd break something or go through the drawers, and they left it tidier than we do. No, the odd thing was being in somebody's actual life. There was a height chart on the kitchen door. The neighbours waved. In a hotel you're a guest, and there I felt I was standing in for someone."},
+{"v":"M1","t":"I'd find that a bit creepy."},
+{"v":"F2","t":"I loved it. You should try it, with your place by the sea."},
+{"v":"M1","t":"I've thought about it. It'd save us a fortune, and I'm not precious about my things, they could break the lot. It's just that August is the only time I'm ever really at home. The rest of the year I'm in airports. I don't want someone else's garden. I want to sit in mine."}],
+"itens":[
+{"tipo":"mc","q":"What struck the woman as strange about the experience?","o":["feeling part of another family's everyday life","finding that her home had been treated carelessly","being looked after as if she were in a hotel"],"c":0,"exp":"“The odd thing was being in somebody's actual life”: a marca da altura das crianças na porta, os vizinhos acenando, a sensação de ocupar o lugar de alguém.","porque":["","A casa foi devolvida em ordem: “they left it tidier than we do”.","O hotel aparece como contraste: lá se é hóspede, na casa ela era quase uma substituta."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"Why does the man hesitate to exchange homes?","o":["He is worried about damage to his property.","He doubts that he would save much money.","He would rather spend his free time at home."],"c":2,"exp":"Ele vive em aeroportos e agosto é o único mês em que fica em casa: “I want to sit in mine”.","porque":["Ele não liga para isso: “they could break the lot”.","A economia seria grande: “It'd save us a fortune”.",""],"licao":"l-cae-1"}]},
+{"ctx":"You hear two colleagues talking about a training day on giving presentations.",
+"audio":[
+{"v":"F1","t":"What did you make of yesterday?"},
+{"v":"M2","t":"I got more out of it than I'd bargained for. I've always been told I speak too fast, so I was ready for that, and the trainer never mentioned it. And my slides were fine, apparently. But she played the recording back and asked me what I was actually trying to say, and I couldn't tell her. Eight minutes, and there wasn't one main point in there."},
+{"v":"F1","t":"Mine was the opposite, I had one point and I made it six times. I liked her, though."},
+{"v":"M2","t":"Did you? I thought she was a bit hard on Stefan."},
+{"v":"F1","t":"He told me afterwards he'd needed it. What I would say is that there were fourteen of us in that room. You got your eight minutes, and then you sat there till five o'clock watching everyone else's. Make it half that number, and I'd sign up again tomorrow."}],
+"itens":[
+{"tipo":"mc","q":"What did the man learn about his own presentation?","o":["He delivered it too quickly.","It lacked a clear message.","Its visual material needed work."],"c":1,"exp":"Ao rever a gravação ele não soube dizer o que queria comunicar: “there wasn't one main point in there”.","porque":["Ele esperava essa crítica, mas “the trainer never mentioned it”.","","Os slides “were fine, apparently”."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What is the woman's criticism of the training day?","o":["The trainer's comments were too harsh.","Too many people were taking part.","There was little chance to observe colleagues."],"c":1,"exp":"Eram catorze na sala, e ela voltaria se fosse “half that number”.","porque":["Quem achou a instrutora dura foi o homem; ela gostou dela e conta que Stefan “needed it”.","","Houve observação demais: ficaram até as cinco “watching everyone else's”."],"licao":"l-cae-1"}]},
+{"ctx":"You hear part of an interview with a geologist who runs a small museum beside a volcano.",
+"audio":[
+{"v":"F2","t":"People live right on the slopes here, Paolo. Visitors must ask you why."},
+{"v":"M1","t":"It's the first thing they ask, and they've usually got the answer ready. The soil. And it's good soil, but hardly anyone farms now. Or they decide we're brave, which makes my neighbours laugh, we're as nervous as anyone. It's much less exciting. Your mother lives there, and your school's there, and the volcano's just what's at the end of the road."},
+{"v":"F2","t":"And what do you want them to leave with?"},
+{"v":"M1","t":"Not the dates of the eruptions, they're on the postcards. And I'm not trying to frighten them, though the shop would do better if I did. There's a wall where people from the village have written what they'd carry if they had ten minutes to get out. Most visitors read that and go quiet, and then they start doing their own list. That's when I think, good, now it's about you."}],
+"itens":[
+{"tipo":"mc","q":"According to Paolo, why do people stay in the area?","o":["Its land is valuable for growing crops.","They feel less fear than other people.","It is where their ties and routines are."],"c":2,"exp":"A razão é “much less exciting”: a mãe mora ali, a escola fica ali e o vulcão é só o que há no fim da rua.","porque":["O solo é bom, “but hardly anyone farms now”.","A coragem é fantasia dos turistas: “we're as nervous as anyone”.",""],"licao":"l-cae-1"},
+{"tipo":"mc","q":"Paolo wants visitors to the museum to","o":["imagine themselves in the residents' position.","remember the main events in its history.","feel alarmed at the power of the volcano."],"c":0,"exp":"Diante do mural, os visitantes começam a fazer a própria lista, e ele pensa: “good, now it's about you”.","porque":["","As datas não são o objetivo: “they're on the postcards”.","Assustar ele descarta: “I'm not trying to frighten them”."],"licao":"l-atitude"}]}]},
+{"id":"cae-l1-22","titulo":"Lectures, hands and a lighthouse","blocos":[
+{"ctx":"You hear two students talking about recorded lectures.",
+"audio":[
+{"v":"F1","t":"Weren't you in the nine o'clock lecture?"},
+{"v":"M1","t":"I'll watch it later. I do that with most of them now. It isn't the early start, I'm up anyway. And I don't believe people who say they pay more attention at home, I certainly don't. It's that I can stop him. When he says something I haven't followed, I go back, and I go back again. You can't put your hand up fourteen times."},
+{"v":"F1","t":"You could put it up once."},
+{"v":"M1","t":"Would you?"},
+{"v":"F1","t":"Not in there, no. But I still go. I mean, I've nothing against the recordings, they saved me when I had flu. And I can't say he's a thrilling speaker. It's the ten minutes afterwards, on the stairs. Somebody says, did you get any of that? And you find that nobody did, and you work it out between you. I'd have given up in the first term without that."}],
+"itens":[
+{"tipo":"mc","q":"Why does the man prefer recorded lectures?","o":["He finds it easier to concentrate at home.","He can go over the parts he finds difficult.","He is able to avoid getting up early."],"c":1,"exp":"“I can stop him”: quando não entende, volta o vídeo quantas vezes precisar.","porque":["Ele diz que em casa não presta mais atenção: “I certainly don't”.","","O horário não pesa: “I'm up anyway”."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What makes the woman attend lectures in person?","o":["the support she gets from other students","the way the lecturer presents his material","the poor quality of the recordings"],"c":0,"exp":"O valor está nos dez minutos na escada, quando descobrem que ninguém entendeu e “you work it out between you”.","porque":["","O professor não empolga: “I can't say he's a thrilling speaker”.","Ela não tem nada contra as gravações: “they saved me when I had flu”."],"licao":"l-cae-1"}]},
+{"ctx":"You hear two friends talking about a photography exhibition.",
+"audio":[
+{"v":"M2","t":"Well, that wasn't what I'd expected from a show called Strangers."},
+{"v":"F2","t":"No. There's hardly a face in it, just hands, and backs of heads. I didn't mind that at all, once I'd got over it. And I'm not one of those people who want everything in colour. But why print them no bigger than a stamp? I spent the whole time queuing to get my nose up against the glass."},
+{"v":"M2","t":"I rather thought that was the idea. You're made to come in close, like someone listening at a door."},
+{"v":"F2","t":"Well, that's clever. I still couldn't see them."},
+{"v":"M2","t":"Did you read the thing on the wall, about how he'd got the pictures?"},
+{"v":"F2","t":"That he asked everyone first? I was surprised, they look so natural."},
+{"v":"M2","t":"It was a weight off my mind, to be honest. I'd been going round with a knot in my stomach, thinking, do they know? After that I could go back and enjoy them."}],
+"itens":[
+{"tipo":"mc","q":"What does the woman criticise about the photographs?","o":["the absence of colour","the lack of faces","the size of the prints"],"c":2,"exp":"Eram “no bigger than a stamp”, e ela passou o tempo na fila para chegar perto do vidro.","porque":["Ela não faz questão de cor: “I'm not one of those people who want everything in colour”.","Quase não há rostos, mas ela diz “I didn't mind that at all”.",""],"licao":"l-cae-1"},
+{"tipo":"mc","q":"How did the man feel when he read the information on the wall?","o":["surprised that the photographs had been arranged","relieved that the subjects had given permission","uncomfortable about having enjoyed the images"],"c":1,"exp":"“It was a weight off my mind”: ele se angustiava pensando se as pessoas sabiam, e o texto dizia que o fotógrafo pediu a todas.","porque":["A surpresa é da mulher: “I was surprised, they look so natural”.","","O desconforto veio antes da leitura; depois ele pôde “go back and enjoy them”."],"licao":"u1-idioms"}]},
+{"ctx":"You hear part of an interview with a woman who looks after a lighthouse.",
+"audio":[
+{"v":"M1","t":"The light's been automatic for decades, Greta. So what do you actually do up there?"},
+{"v":"F1","t":"Paint, largely. The salt eats everything. Visitors are always a bit sorry for me, they imagine it must be lonely, and with four coach parties a day I'd pay for some loneliness. And they imagine it's dangerous, and the worst thing that's ever happened to me is a seagull. What wears me down is that you get round to the north side, and the south side's peeling."},
+{"v":"M1","t":"There was talk of turning the light off altogether."},
+{"v":"F1","t":"There was, and I was asked to speak at the meeting. They expected me to say ships still need it. Well, they don't, they've all got satellites, and I wasn't going to stand there and fib. I could've said it brings in tourists, but so does the ice-cream van. I just told them I'd grown up with that beam going across my bedroom ceiling. And I asked who else had. Nearly every hand went up."}],
+"itens":[
+{"tipo":"mc","q":"What does Greta find hardest about her work?","o":["its solitary character","its physical dangers","its never-ending nature"],"c":2,"exp":"Quando termina o lado norte, o sul já está descascando: o trabalho nunca acaba, e isso “wears me down”.","porque":["Com quatro excursões por dia, ela pagaria por um pouco de solidão.","O pior acidente até hoje foi “a seagull”.",""],"licao":"u1-phrasal-2"},
+{"tipo":"mc","q":"On what grounds did Greta argue for keeping the light?","o":["its emotional importance to local people","its continuing usefulness to ships","its contribution to the local economy"],"c":0,"exp":"Ela falou do feixe de luz no teto do quarto de infância e perguntou quem mais cresceu com ele: “Nearly every hand went up”.","porque":["","Os navios têm satélite, e ela não quis mentir: “I wasn't going to stand there and fib”.","Ela poderia ter citado os turistas (“I could've said”), mas não usou o argumento."],"licao":"g1-modais-deducao"}]}]},
+{"id":"cae-l1-23","titulo":"Hiring, cold water and a spoon","blocos":[
+{"ctx":"You hear two colleagues talking about a new way of recruiting staff.",
+"audio":[
+{"v":"M1","t":"How was your first interview day without any CVs?"},
+{"v":"F1","t":"Strange. We gave them a problem and watched them work on it. I thought it'd take for ever, and we were done by three. And I expected the candidates to hate it, but they said it was the first time they'd been allowed to show anything. What unsettled me was how often I wanted to peek. I kept thinking, just tell me where she went to university. I'd no idea I leaned on that so heavily."},
+{"v":"M1","t":"I'd keep one old-fashioned thing, though. I'd ring a previous boss. I don't mean to check whether they've told the truth, most people do. And that won't tell you if they're clever, your problem does that. I'd just ask, would you have them back? And then count how many seconds it takes to get an answer."}],
+"itens":[
+{"tipo":"mc","q":"What did the woman find disturbing about the interviews?","o":["her own reliance on background details","the length of time they required","the negative reaction of candidates"],"c":0,"exp":"“I'd no idea I leaned on that so heavily”: ela percebeu o quanto dependia de saber a universidade da pessoa.","porque":["","Ela achou que demoraria, mas “we were done by three”.","Os candidatos gostaram: foi a primeira vez que puderam “show anything”."],"licao":"u1-phrasal-1"},
+{"tipo":"mc","q":"The man would contact a previous employer to find out","o":["whether candidates have been honest.","how intelligent candidates are.","how much candidates were valued."],"c":2,"exp":"A pergunta seria “would you have them back?”, e a demora na resposta mostra se o antigo chefe realmente queria a pessoa.","porque":["Não é para conferir a verdade: “most people do”.","Para isso serve o problema aplicado na entrevista: “your problem does that”.",""],"licao":"l-atitude"}]},
+{"ctx":"You hear two friends talking about swimming in a cold lake.",
+"audio":[
+{"v":"F2","t":"You look very pleased with yourself."},
+{"v":"M2","t":"Nine degrees this morning. Don't worry, I'm not going to tell you it's cured my bad knee. People swear by it, and my knee's exactly as it was. And I don't enjoy it while I'm in there, nobody does, whatever they say. But I've done the worst thing I'm going to do all day, and it's only ten past seven. After that, the boss can say what he likes."},
+{"v":"F2","t":"I'd come, I'm not scared of nine degrees. And I know there's a lifeguard, so it isn't that."},
+{"v":"M2","t":"What is it, then?"},
+{"v":"F2","t":"It's the group. All those matching hats, and the photos, and someone playing the guitar. I like swimming because no one can talk to me."},
+{"v":"M2","t":"Then come on a Monday. There's only me, and I can't speak, my teeth are chattering."},
+{"v":"F2","t":"Monday. No hats?"},
+{"v":"M2","t":"No hats."}],
+"itens":[
+{"tipo":"mc","q":"What benefit does the man get from swimming in the lake?","o":["He takes pleasure in being in the water.","It makes the rest of the day easier to face.","It has helped with a health problem."],"c":1,"exp":"Às sete e dez ele já fez a pior coisa do dia; depois disso “the boss can say what he likes”.","porque":["Dentro da água ele não se diverte: “I don't enjoy it while I'm in there”.","","O joelho continua “exactly as it was”."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What puts the woman off joining him?","o":["the social side of the activity","the temperature of the water","the possible risks involved"],"c":0,"exp":"“It's the group”: gorros iguais, fotos, violão. Ela nada justamente porque ninguém pode falar com ela.","porque":["","O frio não a assusta: “I'm not scared of nine degrees”.","Há salva-vidas, “so it isn't that”."],"licao":"l-cae-1"}]},
+{"ctx":"You hear part of an interview with a man who creates sound effects for radio drama.",
+"audio":[
+{"v":"F1","t":"Walk me through this suitcase of yours, Leo. Celery?"},
+{"v":"M1","t":"Broken bones. Everyone loves that one. People ask why I don't just use recordings, there are thousands of them, and they're excellent, and they'd be cheaper than I am. But the actress does it differently every time. She sits down crossly, she sits down as if her back hurts, and I've got to sit down with her. A recording sits down the same way for ever."},
+{"v":"F1","t":"And is there a sound you're proudest of?"},
+{"v":"M1","t":"You'd want me to say the shipwreck, and that won a prize, but it was mostly a bathtub, and luck. And there's a storm that people still write in about. No. There's a scene where a man reads a letter and decides not to go home. The script just says, silence. I gave him a spoon going round in a cup. And then it stops. Nobody's ever mentioned it, so I know I got it right."}],
+"itens":[
+{"tipo":"mc","q":"Why does Leo prefer to produce sounds live?","o":["It is a cheaper way of working.","The recordings available are of poor quality.","He can adapt to each performance."],"c":2,"exp":"A atriz senta de um jeito diferente a cada vez, e “I've got to sit down with her”; a gravação é sempre igual.","porque":["As gravações é que sairiam mais baratas: “they'd be cheaper than I am”.","Ele diz que são “excellent”.",""],"licao":"l-cae-1"},
+{"tipo":"mc","q":"Leo is particularly proud of the sound of the spoon because","o":["it was awarded a prize.","it did not draw attention to itself.","listeners still talk about it."],"c":1,"exp":"“Nobody's ever mentioned it, so I know I got it right”: o efeito serviu à cena sem ser percebido.","porque":["O prêmio foi para o naufrágio, que ele atribui a “a bathtub, and luck”.","","A tempestade é que ainda rende cartas dos ouvintes."],"licao":"l-atitude"}]}]},
+{"id":"cae-l1-24","titulo":"Endings, hills and stars","blocos":[
+{"ctx":"You hear two members of a book club talking about a novel.",
+"audio":[
+{"v":"M2","t":"You were very quiet on Thursday. Didn't you like it?"},
+{"v":"F1","t":"I did, that was the awkward bit. Everyone was going on about how slow it was, and I'd read it in two sittings. And they thought she was cruel to her characters, and I don't see that at all, she just doesn't rescue them. If I've got a grumble, it's the final chapter. She'd left all those threads hanging so beautifully, and then she goes round and ties every one of them in a bow."},
+{"v":"M2","t":"I hadn't thought of it that way. I liked knowing what became of the brother."},
+{"v":"F1","t":"You would. You read the last page first."},
+{"v":"M2","t":"I do, and I'm not ashamed of it. It isn't impatience. And I'm not trying to get through it faster, I'm the slowest reader in the group. If I know who's left standing, I can stop worrying and look at how it's done. It's like watching a magician's other hand."}],
+"itens":[
+{"tipo":"mc","q":"What is the woman's criticism of the novel?","o":["The pace of it is too slow.","The characters are treated harshly.","The ending of it is too neat."],"c":2,"exp":"No último capítulo a autora pega os fios soltos e “ties every one of them in a bow”: resolve tudo certinho demais.","porque":["Lento é a opinião do grupo; ela leu “in two sittings”.","A crueldade também é opinião do grupo: “I don't see that at all”.",""],"licao":"u1-idioms"},
+{"tipo":"mc","q":"The man reads the last page of a book first so that he can","o":["concentrate on the writer's technique.","satisfy his curiosity straight away.","finish the book in less time."],"c":0,"exp":"Sabendo o desfecho, ele pode “stop worrying and look at how it's done”, como quem observa a outra mão do mágico.","porque":["","Ele nega a pressa de saber: “It isn't impatience”.","Ele é “the slowest reader in the group”."],"licao":"l-cae-1"}]},
+{"ctx":"You hear two colleagues talking about cycling to work on electric bikes.",
+"audio":[
+{"v":"F2","t":"Is that yours outside? I thought you said electric bikes were cheating."},
+{"v":"M1","t":"I did, loudly, for about two years. And I'd still say it's less exercise, my legs know the difference. It hasn't got me here any sooner either, I sit at the same red lights. But I used to look out of the window every morning and have an argument with myself. Rain, wind, that hill. Now I just go. I haven't taken the car since February."},
+{"v":"F2","t":"I've had mine a year, and I'm with you on the hill. What I'd warn you about is winter. Not the battery, everyone told me it'd die in the cold, and it's been perfectly good. And they do put salt on the roads. It's that drivers see someone sitting upright, hardly pedalling, and they reckon you're doing ten miles an hour. Then they pull out. In the dark I assume nobody's got a clue how fast I'm coming."}],
+"itens":[
+{"tipo":"mc","q":"For the man, the main advantage of his electric bike is that","o":["it is improving his level of fitness.","he no longer debates whether to cycle.","he has cut the time his journey takes."],"c":1,"exp":"Antes ele tinha “an argument with myself” por causa da chuva, do vento e da ladeira; “Now I just go”.","porque":["Ele reconhece que é “less exercise”.","","O trajeto não encurtou: “I sit at the same red lights”."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What does the woman warn the man about?","o":["the battery letting him down in winter","the condition of the roads in cold weather","drivers misjudging how fast he is travelling"],"c":2,"exp":"Quem vê o ciclista quase sem pedalar calcula dez milhas por hora e avança: “nobody's got a clue how fast I'm coming”.","porque":["A bateria aguentou o frio: “it's been perfectly good”.","As ruas recebem sal contra o gelo: “they do put salt on the roads”.",""],"licao":"l-cae-1"}]},
+{"ctx":"You hear part of an interview with an astronomer who campaigns for darker skies.",
+"audio":[
+{"v":"M2","t":"You'd like us to switch the lights off, Dr Marsh."},
+{"v":"F1","t":"That's what they print, and then I get letters from people who think I want them to fall down the stairs. I've no wish to see a dark street. Nor am I asking anyone to go out and buy cleverer lamps, most of them are clever enough. Point them at the ground. That's the campaign. A good deal of that light goes straight up, and it isn't keeping anybody safe up there."},
+{"v":"M2","t":"And is this for the sake of your own work?"},
+{"v":"F1","t":"You'd be forgiven for thinking so. But the telescope I use is on a mountain four thousand miles away, it couldn't care less about our car park. And I could give you the case for moths, and it's a strong one, but others make it better than I do. I took my niece to the coast last summer. She's nine. She looked up and asked me who'd put all those there. I'd like that not to take a train ticket."}],
+"itens":[
+{"tipo":"mc","q":"What is Dr Marsh asking for?","o":["a reduction in the number of street lights","a change in the direction of street lights","an investment in more advanced street lights"],"c":1,"exp":"“Point them at the ground. That's the campaign”: basta apontar para baixo a luz que hoje sobe.","porque":["Ela não quer rua escura: “I've no wish to see a dark street”.","","Ela não pede lâmpadas novas: “most of them are clever enough”."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What is Dr Marsh's main reason for running the campaign?","o":["She wants the stars to be visible to everyone.","She hopes to improve conditions for research.","She is concerned about the effect on wildlife."],"c":0,"exp":"A sobrinha só descobriu as estrelas viajando ao litoral; ela quer que isso não dependa de “a train ticket”.","porque":["","O telescópio dela fica a quatro mil milhas e “couldn't care less about our car park”.","O argumento das mariposas ela deixa para outros: “others make it better than I do”."],"licao":"l-atitude"}]}]}
+]}

@@ -1,0 +1,167 @@
+{"parte":"cae-l1","conjuntos":[
+{"id":"cae-l1-01","titulo":"Desks, a play and bees","blocos":[
+{"ctx":"You hear two colleagues talking about a new seating arrangement at their office.",
+"audio":[
+{"v":"M1","t":"So, three weeks with no fixed desks. Have you forgiven them yet?"},
+{"v":"F1","t":"I'm getting there. I was dreading the noise, to be honest, and that's turned out to be a non-issue. And I thought I'd lose half an hour a day hunting for a free seat, but there's always something by the window. What gets me is that I used to pick up so much just by sitting next to Priya. She'd sigh at her screen and I'd know a client was in trouble. Now I hear about it in a meeting two days later."},
+{"v":"M1","t":"Hm, I can see that. Mind you, the finance lot used to be a complete mystery to me, and yesterday one of them talked me through a whole budget over a sandwich."},
+{"v":"F1","t":"So you'd keep it?"},
+{"v":"M1","t":"I'd keep it, but not like this. They told us it would save on rent, and fair enough, the sums add up. But nobody asked which teams actually need to sit together. Half a day of talking to people would have sorted that out."}],
+"itens":[
+{"tipo":"mc","q":"What does the woman dislike about the new arrangement?","o":["the time she wastes looking for a place","the loss of information she gained informally","the level of distraction from people around her"],"c":1,"exp":"Ela sabia dos problemas dos clientes só por sentar ao lado da Priya (“I used to pick up so much”) e agora fica sabendo dois dias depois, em reunião.","porque":["Era o que ela temia, mas não aconteceu: “there's always something by the window”.","","O barulho ela também temia, e descarta: “that's turned out to be a non-issue”."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"The man thinks that the company","o":["should have consulted staff before making the change.","exaggerated the amount of money it would save.","has failed to bring different departments together."],"c":0,"exp":"“Nobody asked which teams actually need to sit together”: faltou ouvir as pessoas antes, e meio dia de conversa teria resolvido.","porque":["","Ele aceita as contas da empresa: “fair enough, the sums add up”.","Aconteceu o contrário: alguém de finanças, que era um mistério para ele, explicou um orçamento inteiro durante o almoço."],"licao":"l-cae-1"}]},
+{"ctx":"You hear two friends talking about a play they have just seen.",
+"audio":[
+{"v":"F2","t":"Well, I'm glad we went, even if my back isn't. Three hours on those seats!"},
+{"v":"M2","t":"I didn't notice the time, funnily enough. What threw me was the second half. I'd read that they'd moved the whole thing to a modern airport, and I thought, here we go, a gimmick, but actually that worked. It's just that by the end I honestly couldn't have told you who had betrayed whom."},
+{"v":"F2","t":"Really? I was fine with all that, I'd done it at school. For me it was the daughter. Everyone in the interval was raving about her, and she's certainly got a voice, you could catch every syllable at the back. But I never once believed she was frightened."},
+{"v":"M2","t":"She's very young, though."},
+{"v":"F2","t":"So was the boy, and he broke my heart. Anyway, would you tell your sister to go?"},
+{"v":"M2","t":"I would, but I'd tell her to read a summary on the bus first."}],
+"itens":[
+{"tipo":"mc","q":"What did the man find difficult about the play?","o":["its length","its setting","its storyline"],"c":2,"exp":"No fim ele não sabia dizer “who had betrayed whom” e recomenda ler um resumo antes: a dificuldade foi acompanhar o enredo.","porque":["Quem reclama das três horas é a mulher; ele diz “I didn't notice the time”.","Ele esperava um truque barato com o aeroporto moderno, mas admite: “actually that worked”.",""],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What is the woman's opinion of the actress who played the daughter?","o":["She was hard to hear from a distance.","She failed to convey emotion convincingly.","She was too inexperienced for the part."],"c":1,"exp":"“I never once believed she was frightened”: a atriz não convenceu ao mostrar medo.","porque":["A voz é justamente o elogio: “you could catch every syllable at the back”.","","A idade é o argumento do homem, e ela o rejeita: o menino também era novo e “he broke my heart”."],"licao":"l-atitude"}]},
+{"ctx":"You hear part of an interview with a woman who keeps bees on the roof of a hospital.",
+"audio":[
+{"v":"M1","t":"Nadia, people assume you started this for the honey."},
+{"v":"F1","t":"They do, and we do sell a bit in the staff canteen, but it barely covers the cost of the jars. And I'd love to say I was out to save the planet, but one hive on a roof won't do that. No, I'd been a nurse on the fourth floor for eleven years, and I'd watched patients stare at an empty bit of concrete all day. I wanted to give them something alive to look at."},
+{"v":"M1","t":"And now you run sessions for other hospitals. What do you tell them?"},
+{"v":"F1","t":"Well, they all arrive worried about stings. In six years we've had two, and both of them were me. And they fret about permission, which took me one phone call. What I try to get across is that bees don't take a break because you've got a busy week. Somebody has to go up there in January, in the dark, after a twelve-hour shift. If there isn't a somebody, buy a nice plant."}],
+"itens":[
+{"tipo":"mc","q":"Nadia decided to keep bees in order to","o":["brighten the days of people being treated.","raise money for hospital facilities.","make a contribution to conservation."],"c":0,"exp":"Ela via os pacientes olhando para o concreto vazio e quis dar a eles “something alive to look at”.","porque":["","O mel mal paga os potes: “it barely covers the cost of the jars”.","Ela descarta a motivação ambiental: “one hive on a roof won't do that”."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What does Nadia warn other hospitals about?","o":["the risk of people being hurt","the difficulty of getting official approval","the commitment such a project demands"],"c":2,"exp":"As abelhas não tiram folga e alguém tem de subir lá em janeiro, no escuro, depois de um plantão de doze horas. Sem essa pessoa, melhor comprar uma planta.","porque":["As picadas preocupam os outros, não ela: foram duas em seis anos, e as duas nela mesma.","A autorização saiu com “one phone call”, então não é o obstáculo.",""],"licao":"l-cae-1"}]}]},
+{"id":"cae-l1-02","titulo":"A street, a cello and pots","blocos":[
+{"ctx":"You hear two neighbours talking about their street being closed to cars on Sundays.",
+"audio":[
+{"v":"M2","t":"Did you see they want to make the Sunday closure permanent?"},
+{"v":"F2","t":"I did. No great shock, when practically everyone here signed the petition. And the café was always going to do well out of it. What I hadn't bargained for is the next road along. All the traffic that used to be ours has simply gone round the corner, and my aunt lives there. She can't open her front windows."},
+{"v":"M2","t":"My worry was more for people like Mr Hale, who can't walk far. But they've given him a pass, and he gets dropped at the door."},
+{"v":"F2","t":"That's something. There's a council meeting about it on Thursday. Are you going?"},
+{"v":"M2","t":"I went to the last one. Everyone got their two minutes, I'll give them that, and the woman in charge had obviously read every letter. But when I asked what they'd do if the figures came out badly, they had nothing. They'd never considered it. You can't call something a trial if there's only one possible result."}],
+"itens":[
+{"tipo":"mc","q":"What has surprised the woman about the closure?","o":["how much local support it has received","the problems it has caused nearby","the benefits it has brought to a business"],"c":1,"exp":"“What I hadn't bargained for” introduz a surpresa: o trânsito foi todo para a rua ao lado, onde a tia nem consegue abrir as janelas.","porque":["O apoio não surpreende: “No great shock”, já que quase todos assinaram o abaixo-assinado.","","Ela já contava com isso: “the café was always going to do well out of it”."],"licao":"u1-phrasal-2"},
+{"tipo":"mc","q":"What did the man think was wrong with the meeting he attended?","o":["Residents were given little chance to speak.","The person in charge was unaware of people's views.","The council had no plan in case the scheme failed."],"c":2,"exp":"Quando ele perguntou o que fariam se os números fossem ruins, “they had nothing. They'd never considered it”.","porque":["Todos tiveram a palavra: “Everyone got their two minutes, I'll give them that”.","A responsável “had obviously read every letter”, portanto conhecia as opiniões.",""],"licao":"l-cae-1"}]},
+{"ctx":"You hear a brother and sister talking about learning a musical instrument.",
+"audio":[
+{"v":"F1","t":"I hear you've taken up the cello again. After what, twenty years?"},
+{"v":"M1","t":"Twenty-two. And before you ask, the neighbours haven't complained, and my fingers still more or less know where to go. No, what gets me down is that I can hear how bad I am. At twelve I thought I sounded wonderful. Now I've spent two decades listening to people who really do."},
+{"v":"F1","t":"But that's an advantage, surely?"},
+{"v":"M1","t":"In theory. My teacher says the same."},
+{"v":"F1","t":"What's she like?"},
+{"v":"M1","t":"Terrifying, I was told, but she's an absolute softie. She hasn't put me in for any exams, she hasn't even mentioned them. What she does do is make me play with others. There's a quartet of us on Tuesdays, a plumber, two retired dentists and me, and I put the hours in because I can't face letting them down. I never did that for Mum."},
+{"v":"F1","t":"Nobody did anything for Mum. You should give a concert."},
+{"v":"M1","t":"We'd need an audience that likes us."}],
+"itens":[
+{"tipo":"mc","q":"What does the man find discouraging?","o":["his awareness of his own limitations","the technique he has lost over the years","the reaction of people living nearby"],"c":0,"exp":"“I can hear how bad I am”: depois de vinte anos ouvindo bons músicos, ele percebe o quanto toca mal.","porque":["","Os dedos ainda lembram: “my fingers still more or less know where to go”.","Os vizinhos “haven't complained”."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What makes the man practise regularly?","o":["the strictness of his teacher","a sense of duty to his fellow players","the prospect of having his progress tested"],"c":1,"exp":"Ele estuda porque “I can't face letting them down”, falando dos colegas do quarteto.","porque":["A fama era de brava, mas ela é “an absolute softie”.","","Não há prova à vista: a professora “hasn't even mentioned them”."],"licao":"u1-phrasal-1"}]},
+{"ctx":"You hear part of a programme in which a potter is talking about her work.",
+"audio":[
+{"v":"M2","t":"You've got a whole shelf here of pots that went wrong, Ines. Most people would hide them."},
+{"v":"F2","t":"Visitors think it's modesty. It's really not, I'm quite vain. And I'm not hoping to sell them, I've had offers and turned them down. Each one has a label with the date, the clay and the temperature. When a glaze goes cloudy on me, I can walk over there and find out when I last made the same mistake."},
+{"v":"M2","t":"And yet there's one in the middle with no label."},
+{"v":"F2","t":"Ah. That came out of the kiln in my first year, and I've still got no idea how I got that green. I've tried to repeat it, oh, forty times. People tell me it's the best thing in the studio, and it's not, it leans to the left. But whenever I start thinking I've got this craft under control, I look at that and remember I haven't."}],
+"itens":[
+{"tipo":"mc","q":"Why does Ines keep the pots that went wrong?","o":["to show visitors that she is modest","to make some money from them eventually","to help her deal with technical problems"],"c":2,"exp":"As etiquetas funcionam como registro: quando um esmalte falha, ela vai à prateleira e descobre quando cometeu o mesmo erro.","porque":["É o que os visitantes supõem, e ela nega: “It's really not, I'm quite vain”.","Recebeu ofertas e recusou: “I've had offers and turned them down”.",""],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What does Ines say about the pot without a label?","o":["It stops her becoming overconfident.","It is superior to her other work.","It is something she can now reproduce."],"c":0,"exp":"Sempre que acha que domina o ofício, ela olha para a peça e lembra que não: “remember I haven't”.","porque":["","É a opinião dos outros, e ela discorda: “it's not, it leans to the left”.","Tentou umas quarenta vezes e continua com “no idea how I got that green”."],"licao":"g1-elipse-substituicao"}]}]},
+{"id":"cae-l1-03","titulo":"Marks, a train and seagrass","blocos":[
+{"ctx":"You hear two students talking about a group project.",
+"audio":[
+{"v":"M2","t":"Did you get your mark for the group project?"},
+{"v":"F1","t":"Sixty-eight. Same as the other three, obviously."},
+{"v":"M2","t":"You mean Callum got sixty-eight for turning up twice?"},
+{"v":"F1","t":"Oh, I've made my peace with Callum. He did the slides in the end, and they were good. And I can't say we were marked down, I'd have given us less. It's that Dr Weir's comments talk about the team's decision to drop the survey. There wasn't any such decision. Two of us argued about it for a week, and nobody reading that would know."},
+{"v":"M2","t":"You could go and see him."},
+{"v":"F1","t":"And say what?"},
+{"v":"M2","t":"Well, not that you want it looked at again, because they never do that. And don't go naming names. I'd just ask him whether next year's groups could hand in a short diary with the project, who did what and when. He'd probably jump at it. He's got forty of these to read, and he's guessing, same as everybody."}],
+"itens":[
+{"tipo":"mc","q":"What is the woman unhappy about?","o":["the small contribution made by one student","the grade which the group was awarded","the inaccurate picture given in the feedback"],"c":2,"exp":"O comentário do professor fala em decisão da equipe, mas “There wasn't any such decision”: houve uma semana de discussão que ninguém vai saber.","porque":["Quem critica Callum é o homem; ela já fez as pazes, porque ele fez bons slides.","A nota não incomoda: “I'd have given us less”.",""],"licao":"l-cae-1"},
+{"tipo":"mc","q":"The man advises the woman to","o":["propose a new requirement for future projects.","identify the people who caused the problems.","request that the work be assessed again."],"c":0,"exp":"Ele sugere que os grupos do ano seguinte entreguem um diário curto dizendo quem fez o quê, ou seja, uma exigência nova.","porque":["","Ele desaconselha: “don't go naming names”.","Ele descarta a revisão da nota: “they never do that”."],"licao":"l-cae-1"}]},
+{"ctx":"You hear two friends talking about travelling by night train.",
+"audio":[
+{"v":"F2","t":"So, was the sleeper worth it?"},
+{"v":"M1","t":"Well, I've done that trip by plane a dozen times, and I can't pretend this was cheaper. It was nearly double. Nor did I sleep much, there was a man below me who snored in two languages. But you know that horrible hour when you land somewhere and you've no sense of having gone anywhere? I didn't get that. I watched the fields turn into mountains, and by breakfast I felt I'd earned the place."},
+{"v":"F2","t":"See, I'd love that. I did one in my twenties, and I remember the corridor, everyone sharing food and telling their life stories."},
+{"v":"M1","t":"Ah, now that's gone, I'm afraid. It's all private cabins. People slide the door shut and that's the last you see of them. Everything else has improved, mind you. We arrived to the minute, and the sheets were better than mine at home."},
+{"v":"F2","t":"I'd swap clean sheets for a good story any day."}],
+"itens":[
+{"tipo":"mc","q":"What did the man appreciate about going by night train?","o":["the chance to rest on the way","the feeling of having really travelled","the saving in cost compared with flying"],"c":1,"exp":"De avião se chega sem “sense of having gone anywhere”; no trem ele viu a paisagem mudar e sentiu que mereceu o lugar.","porque":["Dormiu pouco, por causa do passageiro que roncava: “Nor did I sleep much”.","","Custou quase o dobro do avião: “I can't pretend this was cheaper”."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"In the man's opinion, night trains today are less","o":["punctual than they were.","comfortable than they were.","sociable than they were."],"c":2,"exp":"Com cabines privativas, as pessoas fecham a porta e somem: acabou a convivência de corredor de que ela se lembra.","porque":["O trem foi pontual: “We arrived to the minute”.","O conforto melhorou: “the sheets were better than mine at home”.",""],"licao":"l-cae-1"}]},
+{"ctx":"You hear part of an interview with a marine biologist who is replanting an underwater plant called seagrass.",
+"audio":[
+{"v":"F1","t":"You put seagrass back on the seabed by hand, Owen. How's it going?"},
+{"v":"M2","t":"Slowly. The seeds are easy enough, volunteers collect those by the bucketful in a weekend. And the money, for once, is there. My trouble is the calendar. You get perhaps nine days a year when the tide, the light and the temperature all agree, and if there's a storm that week, that's it, see you next summer."},
+{"v":"F1","t":"And I gather you've been getting cross with journalists."},
+{"v":"M2","t":"Only slightly. They love writing that a meadow of the stuff soaks up carbon, which it does, nobody's made that up. And they've been very kind to us. But then they write it as though planting one gives everybody permission to carry on as normal. I've got two hectares. That's a couple of football pitches. I want people to be pleased about it and still be worried, and that's a hard headline to write."}],
+"itens":[
+{"tipo":"mc","q":"What is the main difficulty Owen faces in his project?","o":["the limited opportunities for doing the work","the lack of adequate financial support","the shortage of material for planting"],"c":0,"exp":"“My trouble is the calendar”: só uns nove dias por ano reúnem maré, luz e temperatura certas.","porque":["","Dinheiro não falta: “the money, for once, is there”.","As sementes são a parte fácil: os voluntários coletam “by the bucketful”."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What does Owen object to in the way journalists report his work?","o":["They get some of the science wrong.","They encourage people to be complacent.","They underestimate what he has achieved."],"c":1,"exp":"As matérias dão a entender que plantar um campo “gives everybody permission to carry on as normal”, isto é, geram acomodação.","porque":["A ciência está correta: “which it does, nobody's made that up”.","","Eles são generosos com o projeto (“very kind to us”); é ele quem lembra que são só dois hectares."],"licao":"l-atitude"}]}]},
+{"id":"cae-l1-04","titulo":"Phones, an injury and novels","blocos":[
+{"ctx":"You hear two teachers talking about a ban on phones at their school.",
+"audio":[
+{"v":"M1","t":"One term without phones. I'd call that a success, wouldn't you?"},
+{"v":"F2","t":"I would. I'm not sure their marks have shifted, it's far too early, and I've still got the same three boys gazing out of the window. But have you stood in the yard at lunchtime? It's deafening. They're actually talking to each other."},
+{"v":"M1","t":"It was the parents I was nervous of. I expected a queue at the gate."},
+{"v":"F2","t":"And?"},
+{"v":"M1","t":"Four emails, and two of those were thanking us. No, if I've got a doubt, it's about us. I was in the staff room yesterday, and there were nine people in there, not a word, all scrolling. The kids walk past that window."},
+{"v":"F2","t":"Oh dear. I was probably one of them."},
+{"v":"M1","t":"You were. I'm not saying take ours away, and I don't want another policy with a form attached. I just think if we're going to preach it, we could at least do our scrolling somewhere they can't see."},
+{"v":"F2","t":"Or, heaven forbid, have a conversation."}],
+"itens":[
+{"tipo":"mc","q":"What change has the woman noticed in the pupils?","o":["They are paying more attention in class.","They are getting better results.","They are interacting with one another more."],"c":2,"exp":"No intervalo o barulho é ensurdecedor porque “They're actually talking to each other”.","porque":["Os mesmos três meninos continuam olhando pela janela.","Sobre as notas ela diz que “it's far too early”.",""],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What point does the man make about the staff?","o":["They should be covered by the same ban.","They are setting pupils a poor example.","They have faced unfair criticism from parents."],"c":1,"exp":"Os alunos passam pela janela e veem nove professores calados mexendo no celular; quem prega a regra deveria ao menos não ser visto.","porque":["Ele nega que queira isso: “I'm not saying take ours away”, nem quer outra norma.","","Os pais quase não reclamaram: quatro e-mails, dois deles de agradecimento."],"licao":"l-atitude"}]},
+{"ctx":"You hear a runner talking to her coach after an injury.",
+"audio":[
+{"v":"M2","t":"So the physio's happy. How about you?"},
+{"v":"F1","t":"The ankle's fine. I've stopped thinking about it, which I never thought I'd say. And I'm not as unfit as I'd feared, all that time in the pool paid off. It's more that, for ten weeks, I had weekends. I went to my cousin's wedding and stayed till the end. And I'm lying there thinking, do I actually want to get up at five again?"},
+{"v":"M2","t":"Right. Well, I'm glad you've told me."},
+{"v":"F1","t":"You're not going to give me the speech?"},
+{"v":"M2","t":"No speech. I've had athletes who came back too early because I pushed, and I regret every one. And I'm not going to tell you it'll feel better once you've won something, because you have won things, and here we are. Take the rest of the month. Don't run, don't ring me. If you find you've got your shoes on one morning and you don't know why, then we'll talk."}],
+"itens":[
+{"tipo":"mc","q":"How does the runner feel now?","o":["unsure about her commitment to the sport","anxious about being injured again","frustrated at the fitness she has lost"],"c":0,"exp":"Depois de dez semanas com fins de semana livres, ela se pergunta “do I actually want to get up at five again?”.","porque":["","Do tornozelo ela já nem se lembra: “I've stopped thinking about it”.","A forma física não caiu tanto: “I'm not as unfit as I'd feared”."],"licao":"l-atitude"},
+{"tipo":"mc","q":"How does the coach respond to what she says?","o":["He reminds her how rewarding success can be.","He urges her to resume training gradually.","He gives her time to make up her own mind."],"c":2,"exp":"“Take the rest of the month. Don't run, don't ring me”: ele deixa a decisão com ela, sem prazo de volta.","porque":["Ele se recusa a usar esse argumento: “I'm not going to tell you it'll feel better once you've won something”.","Ele manda não correr de jeito nenhum e lamenta os atletas que voltaram cedo porque ele insistiu.",""],"licao":"l-cae-1"}]},
+{"ctx":"You hear part of an interview with a woman who translates novels.",
+"audio":[
+{"v":"M1","t":"Is it true you don't read a novel before you start translating it, Marta?"},
+{"v":"F2","t":"It is, and it horrifies people. They assume I'm short of time. I'm not, publishers are quite generous these days. Nor am I trying to impress anybody. It's just that if I know on page ten that the uncle is a thief, I can't help letting it slip. I'll choose a slightly darker word for his smile. This way I'm as innocent as the reader."},
+{"v":"M1","t":"Then you go back, presumably."},
+{"v":"F2","t":"Four or five times."},
+{"v":"M1","t":"And do you consult the author?"},
+{"v":"F2","t":"Once, at the very end, with a list. They're usually charming about it, and they know their own books inside out, so it isn't that they can't help. But they explain. They tell you what they meant. And what they meant isn't always what they put on the page, and it's the page I'm paid for."}],
+"itens":[
+{"tipo":"mc","q":"Marta avoids reading a novel in advance because she","o":["is given tight deadlines by publishers.","is afraid of giving something away too soon.","enjoys showing what she is capable of."],"c":1,"exp":"Se já soubesse que o tio é ladrão, escolheria uma palavra mais sombria e entregaria a informação antes da hora: “I can't help letting it slip”.","porque":["O prazo não é problema: os editores são “quite generous these days”.","","Ela nega querer se exibir: “Nor am I trying to impress anybody”."],"licao":"u1-idioms"},
+{"tipo":"mc","q":"Why does Marta limit her contact with authors?","o":["Their intentions may not match the actual text.","They are often unwilling to answer questions.","They tend to forget details of their own work."],"c":0,"exp":"O autor conta o que quis dizer, mas isso “isn't always what they put on the page”, e o trabalho dela é traduzir a página.","porque":["","Eles são “usually charming about it”, portanto dispostos a responder.","Conhecem os próprios livros “inside out”."],"licao":"l-cae-1"}]}]},
+{"id":"cae-l1-05","titulo":"Bread, labels and naps","blocos":[
+{"ctx":"You hear two friends talking about a weekend bread-making course.",
+"audio":[
+{"v":"F2","t":"How was the bread course?"},
+{"v":"M2","t":"Brilliant. Not that I've come home with a single new recipe, I could have got all of those from the book. And the loaf I made would hold a door open. But the teacher had us working the dough with our eyes shut. He kept saying, stop looking at the clock, what's it telling you? And I've realised that for years I've been following instructions instead of paying attention."},
+{"v":"F2","t":"That sounds a bit mystical for a Saturday morning."},
+{"v":"M2","t":"You ought to go."},
+{"v":"F2","t":"I'm tempted. The price is reasonable, for two days with lunch, and I could easily get a lift with you. But I know what I'm like. I'd buy four kinds of flour, bake like mad for a fortnight, and in a year's time I'd be throwing it all out. Ask me again when I've finished with the last thing I was mad about."},
+{"v":"M2","t":"The ukulele?"},
+{"v":"F2","t":"The ukulele."}],
+"itens":[
+{"tipo":"mc","q":"What did the man gain from the course?","o":["a better feel for what he is doing","a wider range of things to make","a result that he could be proud of"],"c":0,"exp":"Trabalhar a massa de olhos fechados mostrou que ele seguia instruções “instead of paying attention”: ganhou sensibilidade, não técnica de livro.","porque":["","Não trouxe “a single new recipe”.","O pão ficou duro como pedra: “would hold a door open” (serviria de peso de porta)."],"licao":"l-cae-1"},
+{"tipo":"mc","q":"Why is the woman reluctant to do the course?","o":["She thinks it is rather expensive.","She doubts that her enthusiasm would last.","She would find it awkward to get there."],"c":1,"exp":"Ela se conhece: duas semanas de empolgação e, em um ano, tudo no lixo. O ukulele é o exemplo da última mania.","porque":["O preço ela considera “reasonable”.","","O transporte está resolvido: “I could easily get a lift with you”."],"licao":"l-atitude"}]},
+{"ctx":"You hear two museum employees talking about the labels in an exhibition.",
+"audio":[
+{"v":"F1","t":"Have you seen the new labels for the ship gallery? Fifty words each, that's the rule now."},
+{"v":"M1","t":"I have, and I was all set to hate them. I assumed we'd be talking down to people, and we're not, they're actually rather sharp. And they're finally big enough for my dad to read. But they've taken out every perhaps and every probably. That cup may have belonged to the captain. We don't know. The label says it did."},
+{"v":"F1","t":"I suppose there's no room for doubt in fifty words."},
+{"v":"M1","t":"There is. It takes one."},
+{"v":"F1","t":"Fair point. I'd go further, actually. I'd put the argument on the wall. Two experts, two opinions, and let people decide whose side they're on."},
+{"v":"M1","t":"Mightn't they find that confusing?"},
+{"v":"F1","t":"That's what the director said, and I don't buy it. We're never more interesting than when we disagree, and we hide it as if it were a leak in the roof."}],
+"itens":[
+{"tipo":"mc","q":"What is the man's criticism of the new labels?","o":["They are patronising to the public.","They are difficult for some people to read.","They present guesses as facts."],"c":2,"exp":"Tiraram todo “perhaps” e “probably”: a xícara talvez fosse do capitão, mas a etiqueta afirma que era.","porque":["Ele temia isso (“talking down to people”), mas diz “we're not, they're actually rather sharp”.","As letras estão “finally big enough for my dad to read”.",""],"licao":"g1-modais-deducao"},
+{"tipo":"mc","q":"The woman would like the museum to","o":["reveal where specialists hold different views.","avoid displaying anything that may confuse visitors.","leave it to the experts to settle disputes."],"c":0,"exp":"Ela quer pôr “the argument on the wall”, com duas opiniões de especialistas, em vez de esconder a divergência.","porque":["","O medo de confundir é do colega e da diretora; ela responde “I don't buy it”.","Ela quer que o público decida: “let people decide whose side they're on”."],"licao":"u1-idioms"}]},
+{"ctx":"You hear part of a programme in which a sleep researcher is talking about taking naps.",
+"audio":[
+{"v":"F2","t":"You've studied afternoon naps for twenty years, Professor Lindqvist. Do you take one?"},
+{"v":"M2","t":"I don't, and people feel rather cheated. It's not that I doubt the results. A short nap does sharpen you up, we've seen it again and again. And my department wouldn't mind, they've even got a couch. The truth is I wake up furious. Some of us do. I'm no good to anyone till four o'clock."},
+{"v":"F2","t":"So what do you say to companies who are putting in special rooms for it?"},
+{"v":"M2","t":"I don't tell them people will abuse it, if anything they're too shy to go in. And it won't cost them much, a room and a few beds. I just ask the managers one thing. Why are your people so tired? Usually it turns out they're answering messages at midnight. And then the room isn't a kindness, it's a way of not having that conversation."}],
+"itens":[
+{"tipo":"mc","q":"Why does the researcher not take naps himself?","o":["He is unconvinced by the evidence for them.","His employer would not approve of them.","They have a bad effect on his mood."],"c":2,"exp":"“The truth is I wake up furious”: acorda de péssimo humor e fica inútil até as quatro.","porque":["Ele confirma os resultados: “It's not that I doubt the results”.","O departamento não se importaria e tem até um sofá para isso.",""],"licao":"l-cae-1"},
+{"tipo":"mc","q":"What concerns the researcher about nap rooms at work?","o":["Some employees may take advantage of them.","They allow companies to ignore the real problem.","The expense involved is hard to justify."],"c":1,"exp":"O cansaço vem de responder mensagens à meia-noite; a sala é “a way of not having that conversation”, isto é, de fugir da causa.","porque":["Ele diz o contrário: as pessoas são “too shy to go in”.","","O custo é baixo: “it won't cost them much”."],"licao":"l-cae-1"}]}]}
+]}
