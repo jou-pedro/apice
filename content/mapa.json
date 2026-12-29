@@ -1,0 +1,1330 @@
+{
+ "blocos": [
+  {
+   "id": "g1",
+   "nome": "Gramática C1",
+   "hab": "gramatica",
+   "licoes": [
+    {
+     "id": "g1-tempos-narrativos",
+     "titulo": "Tempos narrativos",
+     "cobre": "past simple, continuous, perfect e perfect continuous; used to e would",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 1
+    },
+    {
+     "id": "g1-present-perfect",
+     "titulo": "Present perfect a fundo",
+     "cobre": "simple e continuous, contraste com o passado, for/since/yet/already, this is the first time",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 2
+    },
+    {
+     "id": "g1-futuro",
+     "titulo": "Futuro em todas as formas",
+     "cobre": "will, going to, present, future continuous e perfect; be to, be due to, be bound to, be about to",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 3
+    },
+    {
+     "id": "g1-modais-deducao",
+     "titulo": "Modais de dedução e modais perfeitos",
+     "cobre": "must/can't/might have done, should have, could have, may well",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 4
+    },
+    {
+     "id": "g1-modais-obrigacao",
+     "titulo": "Obrigação, necessidade e permissão",
+     "cobre": "must, have to, be supposed to, needn't have e didn't need to, be allowed to",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 5
+    },
+    {
+     "id": "g1-condicionais",
+     "titulo": "Condicionais e alternativas ao if",
+     "cobre": "zero a terceira; unless, provided that, as long as, otherwise, in case, but for",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 6
+    },
+    {
+     "id": "g1-condicionais-mistas",
+     "titulo": "Condicionais mistas",
+     "cobre": "passado com efeito no presente e presente com efeito no passado",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 7
+    },
+    {
+     "id": "g1-passiva",
+     "titulo": "Voz passiva e passiva de relato",
+     "cobre": "todas as formas; it is said that, he is said to have; passiva com dois objetos",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 8
+    },
+    {
+     "id": "g1-causativa",
+     "titulo": "Causativas",
+     "cobre": "have/get something done, get somebody to do, have somebody do, need doing",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 9
+    },
+    {
+     "id": "g1-discurso-indireto",
+     "titulo": "Discurso indireto e verbos de relato",
+     "cobre": "mudança de tempos, padrões de suggest, deny, accuse, urge, insist",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 10
+    },
+    {
+     "id": "g1-gerundio-infinitivo",
+     "titulo": "Gerúndio e infinitivo",
+     "cobre": "padrões verbais, mudança de sentido, infinitivo perfeito e passivo",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 11
+    },
+    {
+     "id": "g1-subjuntivo",
+     "titulo": "Wish, if only, would rather, it's time",
+     "cobre": "passado irreal, as if/as though, subjuntivo depois de suggest e demand",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 12
+    },
+    {
+     "id": "g1-inversao",
+     "titulo": "Inversão com advérbios negativos",
+     "cobre": "never, rarely, hardly...when, no sooner...than, only, not until, under no circumstances",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 13
+    },
+    {
+     "id": "g1-cleft",
+     "titulo": "Cleft sentences e ênfase",
+     "cobre": "it is/was...that, what...is, all...is, do/does/did enfático",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 14
+    },
+    {
+     "id": "g1-relativas",
+     "titulo": "Orações relativas",
+     "cobre": "defining e non-defining, preposição + which/whom, whose, whereby, all of whom",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 15
+    },
+    {
+     "id": "g1-participios",
+     "titulo": "Orações participiais",
+     "cobre": "-ing, -ed, having done, reduced relatives, sujeito pendente",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 16
+    },
+    {
+     "id": "g1-artigos-quantificadores",
+     "titulo": "Artigos, determinantes e quantificadores",
+     "cobre": "the/zero, few/a few, much/many, either/neither, each/every, whole/all",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 17
+    },
+    {
+     "id": "g1-preposicoes",
+     "titulo": "Preposições dependentes",
+     "cobre": "adjetivo, verbo e substantivo + preposição",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 18
+    },
+    {
+     "id": "g1-conectivos",
+     "titulo": "Conectivos e coesão",
+     "cobre": "concessão, causa, resultado, finalidade, contraste, adição; pontuação",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 19
+    },
+    {
+     "id": "g1-comparacao",
+     "titulo": "Comparação, grau e intensidade",
+     "cobre": "the more...the more, nowhere near, by far, so/such, too/enough, as...as",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 20
+    },
+    {
+     "id": "g1-elipse-substituicao",
+     "titulo": "Elipse e substituição",
+     "cobre": "so, not, do so, one, that of, to sozinho, auxiliares",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 21
+    },
+    {
+     "id": "g1-it-preparatorio",
+     "titulo": "It e there preparatórios e orações nominais",
+     "cobre": "find it hard to, it is no use, there being, the fact that",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 22
+    },
+    {
+     "id": "g1-ordem-adverbios",
+     "titulo": "Ordem das palavras e advérbios",
+     "cobre": "posição de advérbios, inversão de lugar, perguntas indiretas",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 23
+    },
+    {
+     "id": "g1-concordancia",
+     "titulo": "Concordância e substantivos incontáveis",
+     "cobre": "coletivos, none/either of, advice, research, information, a number of",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 24
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "nome": "Use of English C1",
+   "hab": "uso",
+   "licoes": [
+    {
+     "id": "u1-estrategia-cloze",
+     "titulo": "Estratégia: Parts 1 e 2",
+     "cobre": "como atacar o cloze de múltipla escolha e o cloze aberto",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 1
+    },
+    {
+     "id": "u1-estrategia-kwt",
+     "titulo": "Estratégia: key word transformations",
+     "cobre": "os padrões que mais caem, limite de 3 a 6 palavras, pontuação em duas metades",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 2
+    },
+    {
+     "id": "u1-phrasal-1",
+     "titulo": "Phrasal verbs I",
+     "cobre": "com up, out, down, off: sentido das partículas",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 3
+    },
+    {
+     "id": "u1-phrasal-2",
+     "titulo": "Phrasal verbs II",
+     "cobre": "três partes e significados múltiplos: come up with, put up with, get round to",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 4
+    },
+    {
+     "id": "u1-collocations-1",
+     "titulo": "Collocations I: verbo + substantivo",
+     "cobre": "make, do, take, raise, draw, bear, pose, reach",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 5
+    },
+    {
+     "id": "u1-collocations-2",
+     "titulo": "Collocations II: adjetivo e advérbio",
+     "cobre": "deeply concerned, highly likely, bitterly disappointed, heavy/strong",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 6
+    },
+    {
+     "id": "u1-idioms",
+     "titulo": "Idioms e expressões fixas",
+     "cobre": "os que aparecem em textos e provas de C1",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 7
+    },
+    {
+     "id": "u1-formacao-prefixos",
+     "titulo": "Formação de palavras I: prefixos e negativos",
+     "cobre": "un-, in-, dis-, mis-, over-, under-, out-, en-",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 8
+    },
+    {
+     "id": "u1-formacao-sufixos",
+     "titulo": "Formação de palavras II: sufixos e mudanças internas",
+     "cobre": "substantivos, adjetivos, advérbios, strong/strength, plural",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 9
+    },
+    {
+     "id": "u1-academicas",
+     "titulo": "Vocabulário acadêmico",
+     "cobre": "verbos e substantivos de texto acadêmico; famílias de palavras",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 10
+    },
+    {
+     "id": "u1-registro",
+     "titulo": "Registro formal, neutro e informal",
+     "cobre": "como trocar de registro sem errar o tom",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 11
+    },
+    {
+     "id": "u1-confusoes",
+     "titulo": "Falsos amigos e palavras que confundem",
+     "cobre": "actually, eventually, pretend; rise/raise, lie/lay, affect/effect",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 12
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "nome": "Gramática C2",
+   "hab": "gramatica",
+   "licoes": [
+    {
+     "id": "g2-inversao-avancada",
+     "titulo": "Inversão avançada",
+     "cobre": "had I known, were it to, should you, so/such...that, nor, as did, little did",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 1
+    },
+    {
+     "id": "g2-subjuntivo-formal",
+     "titulo": "Subjuntivo formal e fórmulas",
+     "cobre": "be that as it may, lest, come what may, far be it from me, suffice it to say",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 2
+    },
+    {
+     "id": "g2-cleft-avancado",
+     "titulo": "Foco e ênfase avançados",
+     "cobre": "wh-clefts invertidas, fronting, the thing is, it was not until",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 3
+    },
+    {
+     "id": "g2-modais-nuance",
+     "titulo": "Modais: nuances",
+     "cobre": "might as well, may well, dare, need, would habitual, should putativo, can't but",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 4
+    },
+    {
+     "id": "g2-condicionais-implicitas",
+     "titulo": "Condicionais implícitas e formais",
+     "cobre": "were it not for, given, supposing, if...were to, failing that, what if",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 5
+    },
+    {
+     "id": "g2-participios-absolutos",
+     "titulo": "Particípios e construções absolutas",
+     "cobre": "weather permitting, with + objeto + particípio, being, having been",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 6
+    },
+    {
+     "id": "g2-nominalizacao",
+     "titulo": "Nominalização e estilo denso",
+     "cobre": "verbo em substantivo, sintagma nominal complexo, there is no denying",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 7
+    },
+    {
+     "id": "g2-passivas-avancadas",
+     "titulo": "Passivas avançadas",
+     "cobre": "get passive, passiva com preposição, dupla passiva, be left to, stand to",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 8
+    },
+    {
+     "id": "g2-aspecto-distancia",
+     "titulo": "Tempo e aspecto: distância e nuance",
+     "cobre": "passado de polidez, was to have done, future in the past, would have been doing",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 9
+    },
+    {
+     "id": "g2-concessao-avancada",
+     "titulo": "Concessão e contraste avançados",
+     "cobre": "albeit, much as, try as he might, however + adjetivo, for all, notwithstanding",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 10
+    },
+    {
+     "id": "g2-relativas-avancadas",
+     "titulo": "Relativas avançadas e -ever",
+     "cobre": "whatever, whoever, sentential which, the point at which, but e as relativos",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 11
+    },
+    {
+     "id": "g2-elipse-avancada",
+     "titulo": "Elipse, substituição e referência avançadas",
+     "cobre": "gapping, if so, such, the former, the like, auxiliares contrastivos",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 12
+    },
+    {
+     "id": "g2-distanciamento",
+     "titulo": "Hedging e posicionamento",
+     "cobre": "it would seem, arguably, tend to, stance adverbials, by no means",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 13
+    },
+    {
+     "id": "g2-graus-avancados",
+     "titulo": "Comparação e grau em C2",
+     "cobre": "not so much...as, no less than, all the more, if anything, little short of",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 14
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "nome": "Use of English C2",
+   "hab": "uso",
+   "licoes": [
+    {
+     "id": "u2-estrategia-cloze",
+     "titulo": "Estratégia: Parts 1 a 3 no C2",
+     "cobre": "cloze com nuance, palavras gramaticais raras, formação com duas mudanças",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 1
+    },
+    {
+     "id": "u2-estrategia-kwt",
+     "titulo": "Estratégia: key word transformations do C2",
+     "cobre": "3 a 8 palavras, idioms e estruturas combinadas",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 2
+    },
+    {
+     "id": "u2-phrasal",
+     "titulo": "Phrasal verbs de C2",
+     "cobre": "sentidos figurados: rule out, tide over, bring about, sound out",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 3
+    },
+    {
+     "id": "u2-collocations-1",
+     "titulo": "Collocations de C2 I",
+     "cobre": "verbo e substantivo: foster, harbour, wield, exert, stem from",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 4
+    },
+    {
+     "id": "u2-collocations-2",
+     "titulo": "Collocations de C2 II",
+     "cobre": "adjetivo, advérbio e tríades: painstakingly, inextricably linked",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 5
+    },
+    {
+     "id": "u2-idioms-1",
+     "titulo": "Idioms de C2 I",
+     "cobre": "corpo, natureza, dinheiro, guerra, jogos",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 6
+    },
+    {
+     "id": "u2-idioms-2",
+     "titulo": "Idioms de C2 II e binômios",
+     "cobre": "by and large, part and parcel, at a loss, in the wake of",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 7
+    },
+    {
+     "id": "u2-quase-sinonimos",
+     "titulo": "Quase sinônimos e nuances",
+     "cobre": "slim/slender/scant, notorious/renowned, conotação e força",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 8
+    },
+    {
+     "id": "u2-formacao",
+     "titulo": "Formação de palavras no C2",
+     "cobre": "unforeseeable, disproportionately, compostos, várias etapas",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 9
+    },
+    {
+     "id": "u2-registro-literario",
+     "titulo": "Registro literário, jornalístico e irônico",
+     "cobre": "metáfora, understatement, tom do autor",
+     "nivel": "C2",
+     "provas": [
+      "CPE",
+      "CAE",
+      "TOEFL"
+     ],
+     "ordem": 10
+    }
+   ]
+  },
+  {
+   "id": "r",
+   "nome": "Reading",
+   "hab": "leitura",
+   "licoes": [
+    {
+     "id": "r-inferencia",
+     "titulo": "Inferência, atitude e propósito",
+     "cobre": "ler o que não está dito, distratores típicos",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 1
+    },
+    {
+     "id": "r-coesao",
+     "titulo": "Coesão e organização do texto",
+     "cobre": "referência, progressão, sinalizadores de parágrafo",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 2
+    },
+    {
+     "id": "r-cae-5",
+     "titulo": "CAE Part 5: texto longo com múltipla escolha",
+     "cobre": "processo, tempo, armadilhas",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 3
+    },
+    {
+     "id": "r-cae-6",
+     "titulo": "CAE Part 6: textos cruzados",
+     "cobre": "comparar opiniões entre quatro autores",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 4
+    },
+    {
+     "id": "r-cae-7",
+     "titulo": "CAE Part 7: parágrafos retirados",
+     "cobre": "pistas de ligação antes e depois da lacuna",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 5
+    },
+    {
+     "id": "r-cae-8",
+     "titulo": "CAE Part 8: associação múltipla",
+     "cobre": "ler as perguntas primeiro, paráfrase",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 6
+    },
+    {
+     "id": "r-cpe-5",
+     "titulo": "CPE Part 5: texto longo no C2",
+     "cobre": "texto literário e ensaístico, tom e ironia",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 7
+    },
+    {
+     "id": "r-cpe-6",
+     "titulo": "CPE Part 6: sete parágrafos retirados",
+     "cobre": "estrutura argumentativa e narrativa",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 8
+    },
+    {
+     "id": "r-cpe-7",
+     "titulo": "CPE Part 7: associação múltipla no C2",
+     "cobre": "distinguir trechos quase iguais",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 9
+    },
+    {
+     "id": "r-toefl-palavras",
+     "titulo": "TOEFL: Complete the Words",
+     "cobre": "usar gramática, prefixos e contexto para completar",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 10
+    },
+    {
+     "id": "r-toefl-cotidiano",
+     "titulo": "TOEFL: Read in Daily Life",
+     "cobre": "avisos, e-mails, posts: objetivo e inferência rápida",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 11
+    },
+    {
+     "id": "r-toefl-academico",
+     "titulo": "TOEFL: Read an Academic Passage",
+     "cobre": "ideia central, vocabulário, função retórica, EXCEPT",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 12
+    }
+   ]
+  },
+  {
+   "id": "l",
+   "nome": "Listening",
+   "hab": "escuta",
+   "licoes": [
+    {
+     "id": "l-fala-conectada",
+     "titulo": "Fala conectada e sotaques",
+     "cobre": "reduções, ligação, weak forms; britânico, americano, australiano",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 1
+    },
+    {
+     "id": "l-atitude",
+     "titulo": "Ouvir atitude, opinião e intenção",
+     "cobre": "entonação, ironia, concordância parcial",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 2
+    },
+    {
+     "id": "l-cae-1",
+     "titulo": "CAE Part 1: três trechos curtos",
+     "cobre": "foco da pergunta, distratores",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 3
+    },
+    {
+     "id": "l-cae-2",
+     "titulo": "CAE Part 2: completar frases",
+     "cobre": "prever a palavra, ortografia, palavra exata",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 4
+    },
+    {
+     "id": "l-cae-3",
+     "titulo": "CAE Part 3: conversa longa",
+     "cobre": "seguir opiniões de duas pessoas",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 5
+    },
+    {
+     "id": "l-cae-4",
+     "titulo": "CAE Part 4: duas tarefas ao mesmo tempo",
+     "cobre": "como dividir as duas escutas",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 6
+    },
+    {
+     "id": "l-cpe-1",
+     "titulo": "CPE Part 1: trechos no C2",
+     "cobre": "função e sentido implícito",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 7
+    },
+    {
+     "id": "l-cpe-2",
+     "titulo": "CPE Part 2: nove frases",
+     "cobre": "vocabulário denso e palavra exata",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 8
+    },
+    {
+     "id": "l-cpe-3",
+     "titulo": "CPE Part 3: entrevista ou debate",
+     "cobre": "posições sutis",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 9
+    },
+    {
+     "id": "l-cpe-4",
+     "titulo": "CPE Part 4: duas tarefas no C2",
+     "cobre": "paráfrase distante",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 10
+    },
+    {
+     "id": "l-toefl-resposta",
+     "titulo": "TOEFL: Listen and Choose a Response",
+     "cobre": "resposta indireta, uma escuta só",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 11
+    },
+    {
+     "id": "l-toefl-conversa",
+     "titulo": "TOEFL: conversas e avisos",
+     "cobre": "objetivo, próximo passo, implicação",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 12
+    },
+    {
+     "id": "l-toefl-palestra",
+     "titulo": "TOEFL: Academic Talk",
+     "cobre": "anotar, estrutura, por que o professor cita isso",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 13
+    }
+   ]
+  },
+  {
+   "id": "w",
+   "nome": "Writing",
+   "hab": "escrita",
+   "licoes": [
+    {
+     "id": "w-paragrafos",
+     "titulo": "Planejar e construir parágrafos coesos",
+     "cobre": "tópico, desenvolvimento, progressão, plano de 5 minutos",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 1
+    },
+    {
+     "id": "w-estilo",
+     "titulo": "Estilo, registro e variedade",
+     "cobre": "formal, neutro, informal; evitar repetição e tradução literal",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 2
+    },
+    {
+     "id": "w-cae-essay",
+     "titulo": "CAE Part 1: essay",
+     "cobre": "escolher 2 de 3 pontos, decidir qual pesa mais",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 3
+    },
+    {
+     "id": "w-cae-report",
+     "titulo": "CAE: report",
+     "cobre": "títulos, situação, recomendação",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 4
+    },
+    {
+     "id": "w-cae-proposal",
+     "titulo": "CAE: proposal",
+     "cobre": "persuadir, plano, benefício",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 5
+    },
+    {
+     "id": "w-cae-review",
+     "titulo": "CAE: review",
+     "cobre": "descrever, avaliar, recomendar",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 6
+    },
+    {
+     "id": "w-cae-letter",
+     "titulo": "CAE: letter e email",
+     "cobre": "formal e informal, abertura e fecho",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 7
+    },
+    {
+     "id": "w-cpe-essay",
+     "titulo": "CPE Part 1: essay de dois textos",
+     "cobre": "resumir, avaliar e integrar com palavras próprias",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 8
+    },
+    {
+     "id": "w-cpe-article",
+     "titulo": "CPE: article",
+     "cobre": "gancho, voz própria, leitor",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 9
+    },
+    {
+     "id": "w-cpe-letter",
+     "titulo": "CPE: letter",
+     "cobre": "carta formal e carta ao editor",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 10
+    },
+    {
+     "id": "w-cpe-report",
+     "titulo": "CPE: report",
+     "cobre": "análise e recomendação em 280 a 320 palavras",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 11
+    },
+    {
+     "id": "w-cpe-review",
+     "titulo": "CPE: review",
+     "cobre": "avaliação com análise",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 12
+    },
+    {
+     "id": "w-toefl-frases",
+     "titulo": "TOEFL: Build a Sentence",
+     "cobre": "ordem das palavras, perguntas indiretas, relativas",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 13
+    },
+    {
+     "id": "w-toefl-email",
+     "titulo": "TOEFL: Write an Email",
+     "cobre": "7 minutos, três pedidos, tom",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 14
+    },
+    {
+     "id": "w-toefl-discussao",
+     "titulo": "TOEFL: Academic Discussion",
+     "cobre": "10 minutos, posição, contribuição própria",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 15
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "nome": "Speaking",
+   "hab": "fala",
+   "licoes": [
+    {
+     "id": "s-funcoes",
+     "titulo": "Funções: opinar, comparar, especular, discordar, resumir",
+     "cobre": "banco de frases com registro",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 1
+    },
+    {
+     "id": "s-pronuncia-sons",
+     "titulo": "Pronúncia I: sons difíceis para brasileiros",
+     "cobre": "th, vogais curtas e longas, -ed, h, consoante final",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 2
+    },
+    {
+     "id": "s-pronuncia-ritmo",
+     "titulo": "Pronúncia II: acento, ritmo e entonação",
+     "cobre": "sílaba tônica, frase, fala conectada",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 3
+    },
+    {
+     "id": "s-fluencia",
+     "titulo": "Fluência e estratégias de conversa",
+     "cobre": "ganhar tempo, reformular, passar a vez",
+     "nivel": "C1",
+     "provas": [
+      "CAE",
+      "CPE",
+      "TOEFL"
+     ],
+     "ordem": 4
+    },
+    {
+     "id": "s-cae-1",
+     "titulo": "CAE Part 1: entrevista",
+     "cobre": "respostas com extensão certa",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 5
+    },
+    {
+     "id": "s-cae-2",
+     "titulo": "CAE Part 2: comparar fotos",
+     "cobre": "comparar e especular em 1 minuto",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 6
+    },
+    {
+     "id": "s-cae-3",
+     "titulo": "CAE Part 3: tarefa em dupla",
+     "cobre": "negociar e decidir",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 7
+    },
+    {
+     "id": "s-cae-4",
+     "titulo": "CAE Part 4: discussão",
+     "cobre": "desenvolver e reagir",
+     "nivel": "C1",
+     "provas": [
+      "CAE"
+     ],
+     "ordem": 8
+    },
+    {
+     "id": "s-cpe-1",
+     "titulo": "CPE Part 1: entrevista",
+     "cobre": "precisão desde a primeira frase",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 9
+    },
+    {
+     "id": "s-cpe-2",
+     "titulo": "CPE Part 2: tarefa em dupla com imagens",
+     "cobre": "reagir e decidir em 4 minutos",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 10
+    },
+    {
+     "id": "s-cpe-3",
+     "titulo": "CPE Part 3: fala de 2 minutos",
+     "cobre": "estrutura, exemplos, resposta ao parceiro",
+     "nivel": "C2",
+     "provas": [
+      "CPE"
+     ],
+     "ordem": 11
+    },
+    {
+     "id": "s-toefl-repetir",
+     "titulo": "TOEFL: Listen and Repeat",
+     "cobre": "memória em blocos, ritmo, exatidão",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 12
+    },
+    {
+     "id": "s-toefl-entrevista",
+     "titulo": "TOEFL: Take an Interview",
+     "cobre": "45 segundos sem preparo, estrutura",
+     "nivel": "C1",
+     "provas": [
+      "TOEFL"
+     ],
+     "ordem": 13
+    }
+   ]
+  }
+ ]
+}
