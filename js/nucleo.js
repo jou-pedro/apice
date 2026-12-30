@@ -135,7 +135,7 @@
   const aberto = s => (' ' + limpo(s) + ' ').replace(/ can't /g, ' cannot ').replace(/ can not /g, ' cannot ').replace(/ won't /g, ' will not ').replace(/ shan't /g, ' shall not ')
     .replace(/n't /g, ' not ').replace(/'ve /g, ' have ').replace(/'re /g, ' are ').replace(/'ll /g, ' will ').replace(/'m /g, ' am ').replace(/\s+/g, ' ').trim();
   const contar = s => aberto(s).split(' ').filter(Boolean).reduce((n, w) => n + 1 + (/'(d)$/.test(w) || /^(he|she|it|that|there|who|what)'s$/.test(w) ? 1 : 0), 0);
-  function corrigir(i, r, max = 6) { // devolve { p, m, obs }
+  function corrigir(i, r, max = 6) { max = i.lim || max; // devolve { p, m, obs }
     if (i.tipo === 'mc') return { p: r === i.c ? 1 : 0, m: 1 };
     if (i.tipo === 'match') return { p: r === i.c ? 1 : 0, m: 1 };
     if (i.tipo === 'kwt') {

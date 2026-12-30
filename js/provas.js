@@ -44,7 +44,7 @@
     const t = $('#simtxt'); if (t) { const c = () => { d.textos[t.dataset.t] = t.value; $('#cont').textContent = `${Prod.palavras(t.value)} palavras`; App.C.aoResponder(); }; t.oninput = c; c(); }
     App.correr(() => { aviso('Tempo esgotado. Seção entregue.'); entregar(); });
   }
-  A.abaSim = el => { if (document.querySelector('.toca.on') || Voz.gravando()) return aviso('Espere o áudio terminar.'); S.d.aba = +el.dataset.v; N.salvar(); aba(); };
+  A.abaSim = el => { if (document.querySelector('.toca.on') || Voz.gravando()) return aviso('Espere o áudio terminar.'); const v = +el.dataset.v; if (/^toefl-(lcr|conv|aviso|talk)/.test(S.d.conjs[S.d.aba]) && v !== S.d.aba && v !== S.d.aba + 1) return aviso(v < S.d.aba ? 'No Listening do TOEFL não dá para voltar.' : 'No Listening do TOEFL, siga na ordem.'); S.d.aba = v; N.salvar(); aba(); };
   A.escolha = el => { S.d.escolha = +el.dataset.v; aba(); };
   A.simGrava = async el => {
     if (Voz.gravando()) { if (el.dataset.on) el._fim(); return; } const { k, s } = el.dataset, cx = el.closest('.rec'), d = S.d; try { await Voz.gravar(); } catch { return aviso('Não consegui usar o microfone.'); }
@@ -58,7 +58,7 @@
     for (const id of d.conjs) {
       const j = conjuntos[id], p = P.PARTES[P.parteDe(id)];
       if (p.hab === 'fala' || (p.hab === 'escrita' && p.id !== 'toefl-frase')) {
-        const reg = p.hab === 'escrita' ? (() => { const bi = j.blocos.length > 1 ? d.escolha || 0 : 0, texto = (d.textos[`${id}.${bi}`] || '').trim(); return texto && { conj: id, bi, texto }; })() : (() => { const falas = j.blocos.flatMap((b, bi) => b.itens.map((i, q) => ({ q: i.q || i.modelo, som: d.textos[`${id}#${bi}.${q}`], tr: '' }))); return falas.some(f => f.som) && { conj: id, falas }; })();
+        const reg = p.hab === 'escrita' ? (() => { const bi = j.blocos.length > 1 ? d.escolha || 0 : 0, texto = (d.textos[`${id}.${bi}`] || '').trim(); return texto && { conj: id, bi, texto }; })() : (() => { const falas = j.blocos.flatMap((b, bi) => b.itens.map((i, q) => ({ q: i.q || (i.audio || []).map(x => x.t).join(' '), som: d.textos[`${id}#${bi}.${q}`], tr: '' }))); return falas.some(f => f.som) && { conj: id, falas }; })();
         if (reg) d.prod.push(Prod.registrar({ ...reg, id: Prod.novoId() + d.prod.length, simulado: s.id }).id); else { d.partes.push({ conj: id, parte: p.id, p: 0, m: 100, pct: 0, vazio: true }); }
       } else { const r = I.pontuar(j, est); P_ += r.p; M_ += r.m; d.partes.push({ conj: id, parte: p.id, p: r.p, m: r.m, pct: N.pct(r.p, r.m), erros: r.erros, resp: Object.fromEntries(Object.entries(d.resp).filter(([k]) => k.startsWith(id + '#'))), sec: d.sec }); }
     }

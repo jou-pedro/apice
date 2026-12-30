@@ -47,7 +47,7 @@
   };
   A.pararFala = async () => { clearInterval(tFala); sr?.parar(); sr = null; const b = await Voz.parar(); if (!b) return; await Voz.espera(250); const id = `${P0.uid}.${P0.n}`; try { await Voz.som.por(id, b); } catch { aviso('Sem espaço para guardar o áudio.'); } seguir({ som: id, tr: P0.tr || '' }); };
   A.semGravar = () => { if (Voz.gravando()) Voz.parar(); clearInterval(tFala); seguir({ tr: '' }); };
-  function seguir(f) { const { i } = P0.its[P0.n]; P0.falas.push({ q: i.q || i.modelo, ...f }); if (++P0.n < P0.its.length) return passo(); const r = registrar({ conj: P0.conj.id, falas: P0.falas }); App.ir(`#/correcao/${r.id}`); }
+  function seguir(f) { const { i } = P0.its[P0.n]; P0.falas.push({ q: i.q || (i.audio || []).map(x => x.t).join(' '), ...f }); if (++P0.n < P0.its.length) return passo(); const r = registrar({ conj: P0.conj.id, falas: P0.falas }); App.ir(`#/correcao/${r.id}`); }
 
   /* Pacote de correção */
   const candidatos = p => App.mapa.blocos.flatMap(b => b.licoes.filter(l => l.provas.includes(p.prova) && App.temLicao(l.id)));
@@ -57,7 +57,7 @@
 
 TASK
 ${bl.map(b => [b.ctx, ...(b.textos || []).map(t => `${t.r ? t.r + ': ' : ''}${t.t}`)].filter(Boolean).join('\n')).join('\n\n')}
-${fala ? '' : `Length required: ${i.max ? `${i.min} to ${i.max}` : `at least ${i.min}`} words. Written: ${palavras(r.texto)}.`}
+${fala ? '' : `${/^toefl-email/.test(r.conj) ? 'Length: no official word limit; do not lower the score for length alone' : /^toefl/.test(r.conj) ? `Length required: at least ${i.min} words; there is no maximum` : `Length required: ${i.max ? `${i.min} to ${i.max}` : `at least ${i.min}`} words`}. Written: ${palavras(r.texto)}.`}
 
 ANSWER
 ${fala ? r.falas.map((f, n) => `[${n + 1}] ${f.q}\nTranscript: ${f.tr || '(see attached audio)'}`).join('\n') : r.texto}

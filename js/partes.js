@@ -6,7 +6,7 @@
 cae-rue1|leitura|Part 1|Cloze de múltipla escolha|10|1|u1-estrategia-cloze|Read the text and choose the word or phrase that best fits each gap.
 cae-rue2|uso|Part 2|Cloze aberto|10|1|u1-estrategia-cloze|Read the text and write one word in each gap.
 cae-rue3|uso|Part 3|Formação de palavras|10|1|u1-formacao-sufixos|Change the word given so that it fits the gap.
-cae-rue4|uso|Part 4|Key word transformations|12|1|u1-estrategia-kwt|Complete the second sentence so that it means the same as the first. Use the key word unchanged and three to six words in total.
+cae-rue4|uso|Part 4|Key word transformations|10|1|u1-estrategia-kwt|Complete the second sentence so that it means the same as the first. Use the key word unchanged and three to six words in total.
 cae-rue5|leitura|Part 5|Texto longo, múltipla escolha|15|2|r-cae-5|Read the text and choose the answer that fits best.
 cae-rue6|leitura|Part 6|Textos cruzados|10|2|r-cae-6|Read the four texts and decide which writer each question refers to.
 cae-rue7|leitura|Part 7|Parágrafos retirados|13|2|r-cae-7|Six paragraphs are missing. Choose the one that fits each gap. There is one extra paragraph.

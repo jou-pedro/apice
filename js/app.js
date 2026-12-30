@@ -155,7 +155,7 @@
       ${(j.modelos || []).map(m => `<section class="card licao"><h2>Modelo comentado ${esc(m.nivel)}</h2><p class="sub">${linha(m.tarefa)}</p><article class="leitura">${rico(m.texto)}</article><ul class="ponto">${m.notas.map(n => `<li>${linha(n)}</li>`).join('')}</ul></section>`).join('')}
       <section class="card licao"><h2>Erros de brasileiro</h2><div>${j.erros.map(e => `<div class="erro"><del>${linha(e.x)}</del><ins>${linha(e.v)}</ins><span class="sub">${linha(e.pq)}</span></div>`).join('')}</div></section>
       <section class="card licao"><h2>Na prova</h2><ul class="ponto">${j.prova.map(p => `<li>${linha(p)}</li>`).join('')}</ul></section>
-      <section class="card"><h2>Agora prove que sabe</h2><p class="sub">Ler não conclui a lição. Faça os ${j.exercicios.length} exercícios e passe no teste.</p><div class="acoes"><a class="bt sec" href="#/licao/${id}/ex">Exercícios${r.ex ? ` (${r.ex.pct}%)` : ''}</a><a class="bt" href="#/licao/${id}/teste">Fazer o teste</a>${btPular('lic', id, `#/bloco/${l.bloco}`)}</div></section>`);
+      <section class="card"><h2>Agora prove que sabe</h2><p class="sub">Ler não conclui a lição. Faça os ${j.exercicios.length} exercícios e passe no teste.</p><div class="acoes"><a class="bt sec" href="#/licao/${id}/ex">Exercícios${r.ex ? ` (${r.ex.pct}%)` : ''}</a><a class="bt" href="#/licao/${id}/teste">Fazer o teste</a>${treinaLicao(id, 'sec')}${btPular('lic', id, `#/bloco/${l.bloco}`)}</div></section>`);
   };
   async function exercicios(id) {
     const j = await pegaLicao(id), l = LIC[id], its = j.exercicios.map((i, n) => ({ i: { ...i, licao: null }, k: `${id}#e${n}` }));
@@ -183,7 +183,14 @@
   const estude = erros => { const l = Object.entries(erros).filter(([id]) => LIC[id]).sort((a, b) => b[1] - a[1]); return l.length ? `<section class="card"><h2>O que estudar agora</h2><div>${l.map(([id, n]) => passoL({ ic: 'livro', t: LIC[id].titulo, s: `${n} ${n === 1 ? 'erro' : 'erros'} neste conteúdo${N.e.lic[id]?.pulado ? '. Você pulou esta lição' : ''}`, href: `#/licao/${id}` })).join('')}</div><p class="nota">As questões erradas foram para o caderno e voltam em dias espaçados.</p></section>` : ''; };
 
   /* Lista de itens corrigida no fim: teste de lição, de bloco e de entrada */
-  function prova(o) { C = o; C.est ||= { resp: {}, sot: 'gb', max: 8, limite: 2 }; C.ini = Date.now();
+  /* Limite de palavras da transformação: 6 no C1, 8 no C2, também quando os níveis se misturam */
+  const limDe = k => { const a = k.split('#')[0]; return LIC[a] ? (LIC[a].nivel === 'C2' ? 8 : 6) : P.PROVAS[P.PARTES[P.parteDe(a)]?.prova]?.limite || 8; };
+  const comLim = its => its.map(x => ({ ...x, i: { ...x.i, lim: limDe(x.k) } }));
+  /* Da lição de volta ao treino: a parte que mais cobra este conteúdo, primeiro a da prova escolhida */
+  const HABLIC = { g: ['uso'], u: ['uso', 'leitura'], r: ['leitura'], l: ['escuta'], w: ['escrita'], s: ['fala'] };
+  const treinaLicao = (id, cls) => [...new Set([...Object.values(P.PARTES).filter(p => p.licao === id).map(p => p.id), ...(ind.cobra?.[id] || []), `${LIC[id].nivel === 'C2' ? 'cpe' : 'cae'}-${{ g: 'rue4', u: 'rue1', r: 'rue5', l: 'l3', w: 'w1', s: 's1' }[id[0]]}`])].filter(p => treinos(p).length && HABLIC[id[0]].includes(P.PARTES[p].hab))
+    .sort((a, b) => (P.PARTES[b].prova === provaAtual()) - (P.PARTES[a].prova === provaAtual())).slice(0, 1).map(p => `<a class="bt ${cls}" href="#/conj/${proximoConj(p).id}">Treinar: ${esc(P.PARTES[p].nome)}</a>`).join('');
+  function prova(o) { C = o; C.its = comLim(C.its); C.est ||= { resp: {}, sot: 'gb', max: 8, limite: 2 }; C.ini = Date.now();
     tela(`${topo(C.titulo, C.volta, C.sub)}<section class="card">${C.its.map(({ i, k }, n) => I.item(i, k, C.est, { num: n + 1 })).join('')}</section>`, { foco: true, pe: `${C.pular || ''}<button class="bt" data-a="corrigirProva">Corrigir</button>` }); }
   A.corrigirProva = async () => {
     const vaz = C.its.filter(({ k }) => I.vazio(C.est.resp[k])).length; if (vaz && !await perguntar('Corrigir agora?', `${vaz} ${vaz === 1 ? 'questão está' : 'questões estão'} sem resposta e ${vaz === 1 ? 'contará' : 'contarão'} como erro.`, 'Corrigir')) return;
@@ -194,8 +201,10 @@
   async function testeLicao(id) {
     const j = await pegaLicao(id), l = LIC[id], its = N.embaralhar(j.teste.map((i, n) => ({ i: { ...i, licao: id }, k: `${id}#t${n}` }))).slice(0, 10);
     prova({ titulo: 'Teste da lição', sub: l.titulo, volta: `#/licao/${id}`, its, est: { resp: {}, sot: l.provas[0] === 'TOEFL' ? 'us' : 'gb', max: l.nivel === 'C2' ? 8 : 6, limite: P.PROVAS[l.provas[0]]?.toques || 2 }, pular: btPular('lic', id, `#/bloco/${l.bloco}`),
-      fim(p, m) { const r = N.nota(N.e.lic, id, p, m), x = N.pct(p, m); if (x >= 80) { if (r.n === 1 || r.melhor === x) N.hoje().lic++; marcarFeito(`#/licao/${id}`); } const prox = proximaLicao(provaAtual());
-        resultado({ titulo: l.titulo, volta: `#/bloco/${l.bloco}`, p, m, texto: r.n > 1 ? `Primeira tentativa: ${r.primeira.pct}%. É ela que vale no diagnóstico.` : 'Primeira tentativa registrada.', botoes: x >= 80 ? `${prox ? `<a class="bt" href="#/licao/${prox.id}">Próxima: ${esc(prox.titulo)}</a>` : ''}<a class="bt sec" href="#/hoje">Hoje</a>` : `<a class="bt" href="#/licao/${id}">Rever a lição</a><button class="bt sec" data-a="refazer">Refazer o teste</button>` }); } });
+      fim(p, m) { const ant = N.e.lic[id]?.ultima, livre = ant && ant.pct < 80 && !(N.e.lic[id].melhor >= 80) ? ant.d + 36e5 : 0; // refazer na hora mede memória, não domínio
+        if (Date.now() < livre) return resultado({ titulo: l.titulo, volta: `#/bloco/${l.bloco}`, p, m, texto: `Valeu como treino. Para concluir a lição, refaça depois das ${new Date(livre).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}: repetir na hora mede memória, não domínio.`, botoes: `<a class="bt" href="#/licao/${id}">Rever a lição</a>${treinaLicao(id, 'sec')}` });
+        const r = N.nota(N.e.lic, id, p, m), x = N.pct(p, m); if (x >= 80) { if (r.n === 1 || r.melhor === x) N.hoje().lic++; marcarFeito(`#/licao/${id}`); } const prox = proximaLicao(provaAtual());
+        resultado({ titulo: l.titulo, volta: `#/bloco/${l.bloco}`, p, m, texto: r.n > 1 ? `Primeira tentativa: ${r.primeira.pct}%. É ela que vale no diagnóstico.` : 'Primeira tentativa registrada.', botoes: x >= 80 ? `${treinaLicao(id, '')}${prox ? `<a class="bt sec" href="#/licao/${prox.id}">Próxima: ${esc(prox.titulo)}</a>` : ''}<a class="bt sec" href="#/hoje">Hoje</a>` : `<a class="bt" href="#/licao/${id}">Rever a lição</a><button class="bt sec" data-a="refazer">Refazer o teste</button>` }); } });
   }
   A.refazer = () => rota();
   T.blocoteste = async id => {
@@ -206,7 +215,7 @@
   T.entrada = async () => {
     const pega = (id, n) => { const b = mapa.blocos.find(x => x.id === id); return N.embaralhar((b?.licoes || []).filter(l => temLicao(l.id))).slice(0, n); }; const its = [];
     for (const l of [...pega('g1', 5), ...pega('u1', 3), ...pega('g2', 5), ...pega('u2', 3)]) { const j = await pegaLicao(l.id), n = Math.floor(Math.random() * j.teste.length); its.push({ i: { ...j.teste[n], licao: l.id }, k: `${l.id}#t${n}` }); }
-    prova({ titulo: 'Teste de entrada', sub: 'Opcional. Todo o conteúdo continua aberto', volta: '#/hoje', its, fim(p, m, erros) { const c = { C1: [0, 0], C2: [0, 0] }; for (const { i, k } of C.its) { const r = I.corrige(i, C.est.resp[k], 8), v = c[LIC[i.licao].nivel]; v[0] += r.p; v[1] += r.m; }
+    prova({ titulo: 'Teste de entrada', sub: 'Opcional. Todo o conteúdo continua aberto', volta: '#/hoje', its, fim(p, m, erros) { const c = { C1: [0, 0], C2: [0, 0] }; for (const { i, k } of C.its) { const r = I.corrige(i, C.est.resp[k], C.est.max), v = c[LIC[i.licao].nivel]; v[0] += r.p; v[1] += r.m; }
       const c1 = N.pct(...c.C1), c2 = N.pct(...c.C2); delete N.hoje().plano; N.salvar(); resultado({ titulo: 'Por onde começar', p, m, erros, texto: `Nas questões de C1 você fez ${c1}%${c.C2[1] ? ` e nas de C2, ${c2}%` : ''}. ${c1 < 80 ? 'Comece pelas lições de C1 em que errou.' : c.C2[1] && c2 < 80 ? 'Base de C1 boa nesta amostra. Alterne revisão de C1 com lições de C2.' : 'Vá direto para o treino por parte e os simulados.'} São poucas questões: é uma sugestão, não um nivelamento.`, botoes: '<a class="bt" href="#/hoje">Ver o plano</a>' }); } });
   };
 
@@ -214,12 +223,12 @@
   T.treinar = async () => {
     const pr = provaAtual(), habs = [...new Set(P.da(pr).map(p => p.hab))];
     tela(`<header class="topo"><h1>Treinar<small>${esc(P.PROVAS[pr].nome)}, parte por parte</small></h1></header><div class="abas2">${Object.entries(P.PROVAS).map(([k, v]) => `<button class="mini ${k === pr ? 'on' : ''}" data-a="prova" data-v="${k}">${esc(v.nome)}</button>`).join('')}</div>
-      ${habs.map(h => `<section class="lista"><h2 style="padding:16px 0 4px">${P.HAB[h]}</h2>${P.da(pr, h).map(p => { const m = mediaParte(p.id), t = treinos(p.id), f = t.filter(c => (N.e.conj[c.id]?.melhor || 0) >= 80).length; return passoL({ ic: { escuta: 'ouvido', escrita: 'caneta', fala: 'mic' }[h] || 'alvo', t: pr === 'TOEFL' ? p.nome : `${p.nome}: ${p.desc}`, s: t.length ? `${f} de ${t.length} conjuntos concluídos` : 'Ainda sem conjuntos', href: `#/parte/${p.id}`, fim: m ? `<b style="color:${cor(m.pct)}">${m.pct}%</b>` : '' }); }).join('')}</section>`).join('')}`);
+      ${habs.map(h => `<section class="lista"><h2 style="padding:16px 0 4px">${P.HAB[h]}</h2>${pr !== 'TOEFL' && h === 'leitura' ? '<p class="nota">Na prova, leitura e Use of English são um caderno só. As Parts 2, 3 e 4 estão logo abaixo, em Use of English, porque a nota delas é separada.</p>' : ''}${P.da(pr, h).map(p => { const m = mediaParte(p.id), t = treinos(p.id), f = t.filter(c => (N.e.conj[c.id]?.melhor || 0) >= 80).length; return passoL({ ic: { escuta: 'ouvido', escrita: 'caneta', fala: 'mic' }[h] || 'alvo', t: pr === 'TOEFL' ? p.nome : `${p.nome}: ${p.desc}`, s: t.length ? `${f} de ${t.length} conjuntos concluídos` : 'Ainda sem conjuntos', href: `#/parte/${p.id}`, fim: m ? `<b style="color:${cor(m.pct)}">${m.pct}%</b>` : '' }); }).join('')}</section>`).join('')}`);
   };
   T.parte = async id => {
     const p = P.PARTES[id], t = treinos(id), m = mediaParte(id), dupla = /^(cae-s[234]|cpe-s[23])$/.test(id);
     tela(`${topo(`${p.nome}${p.prova === 'TOEFL' ? '' : `: ${p.desc}`}`, '#/treinar', `${P.PROVAS[p.prova].nome}, ${P.HAB[p.hab]}`)}
-      <section class="card"><p>${esc(p.instr)}</p><div class="linha"><span class="sub">Tempo sugerido: ${p.min} min</span>${m ? `<span class="sub">Primeiras tentativas: <b>${m.pct}%</b></span>` : ''}</div><div class="acoes">${temLicao(p.licao) ? `<a class="bt sec" href="#/licao/${p.licao}">Aprender a estratégia</a>` : ''}${t.length ? `<a class="bt" href="#/conj/${proximoConj(id).id}">Próximo treino</a>` : ''}${dupla && t.length ? `<a class="bt sec" href="#/dupla/${id}">${ic('dupla')}Modo dupla</a>` : ''}</div></section>
+      <section class="card"><p>${esc(p.instr)}</p><div class="linha"><span class="sub">Tempo sugerido: ${p.min} min</span>${m ? `<span class="sub">Primeiras tentativas: <b>${m.pct}%</b></span>` : ''}</div><div class="acoes">${temLicao(p.licao) ? `<a class="bt sec" href="#/licao/${p.licao}">Aprender a estratégia</a>` : ''}${t.length ? `<a class="bt" href="#/conj/${proximoConj(id).id}">Próximo treino</a>` : ''}${dupla && t.length ? `<a class="bt sec" href="#/dupla/${id}">${ic('dupla')}Modo dupla</a>` : ''}</div>${p.hab === 'escuta' ? '<p class="nota">O áudio é a voz sintética do seu aparelho: mais limpa que a da prova, sem hesitação nem ruído. Nota alta aqui não garante a mesma nota lá. Ouça inglês real toda semana e meça com as provas oficiais.</p>' : /^c.e-s2$/.test(id) ? '<p class="nota">Aqui as fotos vêm descritas em texto. Na prova você só vê a imagem: treine também com fotos de verdade, especulando sobre quem são, o que sentem e por quê.</p>' : ''}</section>
       <div class="lista">${t.map((c, n) => { const r = N.e.conj[c.id], s = N.situacao(r); return passoL({ ic: 'alvo', feito: s === 'ok' || s === 'dominio', t: `${n + 1}. ${c.titulo}`, s: r?.primeira ? `1ª tentativa ${r.primeira.pct}%, melhor ${r.melhor}%` : 'Ainda não feito', href: `#/conj/${c.id}`, fim: tag(s) }); }).join('') || '<p style="padding:16px 0">Nenhum conjunto publicado ainda.</p>'}</div>`);
   };
   const relogio = (seg, txt) => `<div class="relogio" id="rel"><span>${esc(txt)}</span><b data-ini="${Date.now()}" data-seg="${seg}">${mmss(seg)}</b></div>`;
@@ -251,7 +260,7 @@
     return { i: bl.audio ? { ...i, audio: i.tipo === 'match' && /l4$/.test(P.parteDe(a)) ? [bl.audio[q % 5]] : bl.audio } : i, k, trecho: ctx, letras };
   }
   async function rever(ks, fim) { const its = []; for (const k of ks) { try { const x = await itemDe(k); if (x) its.push(x); else delete N.e.erros[k]; } catch { /* arquivo fora do aparelho: tenta outro dia */ } }
-    if (!its.length) return fim(0, 0); C = { its, n: 0, p: 0, m: 0, revisao: true, titulo: 'Revisar erros', volta: '#/hoje', est: { resp: {}, vistos: {}, sot: provaAtual() === 'TOEFL' ? 'us' : 'gb', max: 8, limite: 2 }, fim() { const { p, m } = C; fim(p, m); } }; umAUm(); }
+    if (!its.length) return fim(0, 0); C = { its: comLim(its), n: 0, p: 0, m: 0, revisao: true, titulo: 'Revisar erros', volta: '#/hoje', est: { resp: {}, vistos: {}, sot: provaAtual() === 'TOEFL' ? 'us' : 'gb', max: 8, limite: 2 }, fim() { const { p, m } = C; fim(p, m); } }; umAUm(); }
   T.erros = async modo => {
     const t = Object.entries(N.e.erros), v = N.vencidos(N.e.erros);
     if (modo === 'rever') return rever((v.length ? v : t.map(([k]) => k)).slice(0, 15), (p, m) => { marcarFeito('#/erros/rever'); m ? resultado({ titulo: 'Revisão concluída', p, m, botoes: '<a class="bt" href="#/hoje">Hoje</a>' }) : ir('#/erros'); });

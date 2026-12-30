@@ -12,7 +12,7 @@
 {"tipo":"match","n":2,"q":"Speaker 2","c":"E","exp":"De dia há sempre 'somebody in a suit' cobrando explicação. O sossego (H) não foi o motivo: 'It isn't peaceful, it's bedlam until three'.","licao":"r-inferencia"},
 {"tipo":"match","n":3,"q":"Speaker 3","c":"C","exp":"'I was up anyway': nem remédio nem leite quente funcionavam. Pai e avô fizeram o mesmo (D), mas 'they both told me not to'.","licao":"l-cpe-4"},
 {"tipo":"match","n":4,"q":"Speaker 4","c":"H","exp":"Ela descobriu a hora em que a cidade para e quis 'to live in that'. Colegas (B) e chefe (E) estão descartados: 'I'd nothing against' eles.","licao":"l-cpe-4"},
-{"tipo":"match","n":5,"q":"Speaker 5","c":"B","exp":"O colega cantarolava sem chegar a uma melodia, e isso o fez mudar de turno. O adicional (A) 'would never have tempted me on its own'.","licao":"r-inferencia"},
+{"tipo":"match","n":5,"q":"Speaker 5","c":"B","exp":"O colega cantarolava sem chegar a uma melodia, e isso o fez mudar de turno. O adicional (A) é bem-vindo, mas sozinho 'it'd never have tempted me'.","licao":"r-inferencia"},
 {"tipo":"match","t2":true,"n":6,"q":"Speaker 1","c":"C","exp":"A irmã telefona ao meio-dia e o vizinho usa a furadeira, embora ele já tenha explicado. A volta para casa (F) é a parte de que gosta.","licao":"l-atitude"},
 {"tipo":"match","t2":true,"n":7,"q":"Speaker 2","c":"A","exp":"Um casamento em seis anos, porque 'They stop asking'. Em casa ninguém a acorda: 'they all tiptoe round me', o que afasta C.","licao":"l-cpe-4"},
 {"tipo":"match","t2":true,"n":8,"q":"Speaker 3","c":"D","exp":"Domingo e segunda ele tenta virar 'a man who has breakfast' e só consegue na terça. O tédio (G) é negado: 'I've never had a dull night'.","licao":"r-inferencia"},
@@ -74,7 +74,7 @@
 {"tipo":"match","n":4,"q":"Speaker 4","c":"G","exp":"O tio deixou a casa com a condição de morar nela. Saudade (D) ela nega: não sentia mais falta do lugar que da antiga escola.","licao":"g2-graus-avancados"},
 {"tipo":"match","n":5,"q":"Speaker 5","c":"A","exp":"O pai contou da queda com três semanas de atraso, e 'it was the voice that did it'. A transferência foi consequência, não a causa.","licao":"l-atitude"},
 {"tipo":"match","t2":true,"n":6,"q":"Speaker 1","c":"D","exp":"Para os amigos ele tem vinte e três anos, e pedem carne para quem não come carne. Os amigos (G) continuam todos lá.","licao":"r-inferencia"},
-{"tipo":"match","t2":true,"n":7,"q":"Speaker 2","c":"C","exp":"A palavra exata existe em português e ela não tem 'nowhere to put it'. Da chuva (F) ela sentia falta.","licao":"l-cpe-4"},
+{"tipo":"match","t2":true,"n":7,"q":"Speaker 2","c":"C","exp":"A palavra exata existe em português, mas falta com quem usá-la: 'I've nowhere to put it'. Da chuva (F) ela sentia falta.","licao":"l-cpe-4"},
 {"tipo":"match","t2":true,"n":8,"q":"Speaker 3","c":"A","exp":"Quando ele começa a contar de Lima, 'this sort of blind coming down': os amigos se desligam. Perguntam só se foi bom.","licao":"l-atitude"},
 {"tipo":"match","t2":true,"n":9,"q":"Speaker 4","c":"H","exp":"Médico, conta e banco dependem um do outro, e só a cabra tem registro. O ritmo (E) ela aceitou 'in a week'.","licao":"l-cpe-4"},
 {"tipo":"match","t2":true,"n":10,"q":"Speaker 5","c":"B","exp":"O preço do sanduíche parece 'a misprint', e ele finge já ter comido. Os amigos (G) não o esqueceram: 'people do ring up'.","licao":"r-inferencia"}

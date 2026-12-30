@@ -27,7 +27,7 @@
     const v = est.resp[k], pq = i.tipo === 'mc' && !certo && Number.isInteger(v) ? i.porque?.[v] : '';
     const lic = i.licao && App.licao(i.licao);
     return `<div class="fb ${certo ? 'bom' : meio ? 'meio' : 'ruim'}" role="status"><p class="fb-t">${ic(certo ? 'ok' : 'x')}<b>${certo ? 'Certo' : meio ? 'Metade certa' : vazio(v) ? 'Sem resposta' : 'Errado'}</b>${certo ? '' : `<span>Resposta: <b>${esc(i.tipo === 'mc' ? `${letra(i.c)}) ${N.mostrar(i)}` : N.mostrar(i))}</b></span>`}</p>
-      ${r.obs ? `<p>${esc(r.obs)}</p>` : ''}${pq ? `<p><b>Por que não ${letra(v)}:</b> ${linha(pq)}</p>` : ''}<p>${linha(i.exp)}</p>
+      ${r.obs ? `<p>${esc(r.obs)}</p>` : ''}${r.p && ['kwt', 'gap'].includes(i.tipo) && /\w['’](t|ve|re|ll|d|m)\b/i.test(String(valor(i, v))) ? '<p><b>Na prova:</b> escreva a forma inteira (<i>did not</i>, não <i>didn\'t</i>). O manual do C1 diz que contração não vale.</p>' : ''}${pq ? `<p><b>Por que não ${letra(v)}:</b> ${linha(pq)}</p>` : ''}<p>${linha(i.exp)}</p>
       ${i.tipo === 'mc' && i.porque ? `<details><summary>Por que as outras estão erradas</summary><ul>${i.o.map((o, n) => (n === i.c || n === v ? '' : `<li><b>${letra(n)}) ${esc(o)}</b> ${linha(i.porque[n])}</li>`)).join('')}</ul></details>` : ''}
       ${!certo && lic ? `<a class="vai" href="#/licao/${i.licao}">Estudar: ${esc(lic.titulo)}${N.e.lic[i.licao]?.pulado ? ' (você pulou esta lição)' : ''}</a>` : ''}</div>`;
   }
