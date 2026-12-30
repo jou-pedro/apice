@@ -138,7 +138,7 @@
 {"tipo":"gap","n":4,"a":["ses"],"inteira":"closes","exp":"which retoma a gate, no singular, e pede verbo com -s: closes.","licao":"g1-relativas"},
 {"tipo":"gap","n":5,"a":["t"],"inteira":"it","exp":"Objeto da preposição behind, retomando the vessel: it.","licao":"r-coesao"},
 {"tipo":"gap","n":6,"a":["ter"],"inteira":"water","exp":"O que entra ou escoa numa eclusa, incontável com o verbo is: water.","licao":"r-toefl-palavras"},
-{"tipo":"gap","n":7,"a":["et"],"inteira":"let","exp":"let in = deixar entrar, oposto de drained. O particípio de let é igual à forma base: is let in.","licao":"g1-passiva"},
+{"tipo":"gap","n":7,"a":["et","ed"],"inteira":"let","exp":"let in = deixar entrar, oposto de drained. O particípio de let é igual à forma base: is let in. Led in (conduzida para dentro) também é aceito.","licao":"g1-passiva"},
 {"tipo":"gap","n":8,"a":["r"],"inteira":"or","exp":"Liga duas alternativas: a água entra ou é escoada, conforme o barco sobe ou desce.","licao":"g1-conectivos"},
 {"tipo":"gap","n":9,"a":["til"],"inteira":"until","exp":"A operação dura até os níveis se igualarem: until + oração.","licao":"g1-conectivos"},
 {"tipo":"gap","n":10,"a":["vel"],"inteira":"level","exp":"Sujeito de matches, ligado a different heights: level (nível da água).","licao":"r-coesao"}]}]},
@@ -161,7 +161,7 @@
 {"tipo":"gap","n":5,"a":["as"],"inteira":"was","exp":"recklessness é incontável e a ação já passou: was identical.","licao":"g1-concordancia"},
 {"tipo":"gap","n":6,"a":["nd"],"inteira":"and","exp":"Soma dois argumentos dentro da concessão: mesma imprudência e só o acaso de diferença.","licao":"g1-conectivos"},
 {"tipo":"gap","n":7,"a":["ve"],"inteira":"save","exp":"nothing save = nada exceto. save como preposição é formal e literário, sinônimo de except.","licao":"u2-registro-literario"},
-{"tipo":"gap","n":8,"a":["guished"],"inteira":"distinguished","exp":"Verbo no passado: só o acaso diferenciou a conduta de um da do outro. distinguished.","licao":"u1-academicas"},
+{"tipo":"gap","n":8,"a":["guished","guishes"],"inteira":"distinguished","exp":"Só o acaso diferenciou a conduta de um da do outro. O passado distinguished acompanha was; o presente distinguishes também é aceito, como comentário geral.","licao":"u1-academicas"},
 {"tipo":"gap","n":9,"a":["duct"],"inteira":"conduct","exp":"their pede substantivo ligado ao modo de agir: conduct (conduta). Content e concept não se aplicam a motoristas.","licao":"u1-academicas"},
 {"tipo":"gap","n":10,"a":["epancy"],"inteira":"discrepancy","exp":"Resume a diferença de julgamento sem diferença de conduta: discrepancy. O verbo troubles está no singular.","licao":"g2-nominalizacao"}]}]},
 {"id":"toefl-ctw-36","titulo":"Freedom on Two Wheels","blocos":[{"textos":[{"r":"","t":"When bicycles became affordable in the 1890s, they changed much more than transportation. For t{{1}} first ti{{2}}, ordinary wor{{3}} could li{{4}} miles fr{{5}} their jo{{6}} and vi{{7}} friends i{{8}} other vill{{9}} without pay{{10}} for a horse or a train. Women gained freedom as well, and even their clothing began to change, because long, heavy skirts were dangerous near a moving wheel. Cyclists also demanded smoother roads, which later turned out to be very useful for drivers of cars."}],"itens":[
