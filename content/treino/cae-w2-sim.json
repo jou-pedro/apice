@@ -1,25 +1,293 @@
-{"parte":"cae-w2","conjuntos":[
-{"id":"cae-w2-21","titulo":"Back to school","blocos":[
-{"ctx":"The company which runs the canteen at your college is about to renew its contract, and the college would like the food on offer to be healthier. Students have been invited to send in proposals. In your proposal, you should **say what is unsatisfactory about the present menu**, **suggest changes that would be both healthy and popular**, and **explain how students could be involved in the decisions**.\n\nWrite your **proposal**.","itens":[{"tipo":"escrita","n":1,"genero":"proposal","min":220,"max":260,"tempo":45,"licao":"w-cae-proposal","modelo":"**A healthier canteen that people actually want to use**\n\n**Introduction**\nThe renewal of the catering contract gives the college a rare opportunity. This proposal suggests improvements to the menu and a way of making sure that they last.\n\n**The present menu**\nChips are available every day; fresh fruit is not. The single vegetarian option has been cheese pasta for as long as anyone can remember, and the salad bar, though well intentioned, is usually empty by the time the second group of students arrives. Consequently, many of us walk to the nearest takeaway, which is good for neither our health nor the canteen's income.\n\n**Suggested changes**\nRemoving popular dishes would only cause resentment. It would be wiser to improve them, for example by baking potatoes instead of frying them or offering bean burgers as well as beef. I would also recommend a daily soup, prepared on the premises and sold with bread at a price that competes with a chocolate bar. Finally, fruit should be placed beside the till, where hungry people wait, rather than in a corner.\n\n**Involving students**\nI propose that the contract include two conditions. A small panel of students should taste and score new dishes every month, and the results should be displayed in the canteen. One day a week should also be given over to recipes sent in by students, who come from more than twenty countries.\n\n**Conclusion**\nHealthy food is of no benefit to anyone if it is left on the plate. By asking students first, the college can avoid that waste.","notas":["'Chips are available every day; fresh fruit is not' prova o problema com ponto e vírgula e elipse. Nove palavras fazem o trabalho de um parágrafo.","'both healthy and popular' guia as sugestões: melhorar o que já vende em vez de proibir.","A participação dos alunos vira cláusula de contrato, o que liga a ideia ao contexto da renovação.","Paralelos corretos: 'good for neither our health nor the canteen's income'.","O fecho dá um motivo prático para ouvir os alunos, sem repetir a lista."]}]},
-{"ctx":"You recently took part in a two-week language exchange visit to a school in another country with a group from your college. The teacher in charge, who was unable to travel with you, has asked you for a report. In your report, you should **describe the programme of the visit**, **assess how much it improved participants' language skills**, and **suggest what should be changed before the next visit**.\n\nWrite your **report**.","itens":[{"tipo":"escrita","n":1,"genero":"report","min":220,"max":260,"tempo":45,"licao":"w-cae-report","modelo":"**Exchange visit to Ballyfinnan, Ireland, 7 to 20 March**\n\n**Introduction**\nThe following report covers the recent visit by sixteen members of our college to Ballyfinnan School. It is based on conversations with the whole group on the journey home.\n\n**Programme**\nMornings were devoted to lessons, partly in separate language classes and partly alongside Irish pupils in subjects such as history and music. In the afternoons there were organised activities, including a boat trip, a cookery session and a visit to a local radio station. Evenings and weekends were spent with host families.\n\n**Progress in English**\nAll sixteen participants felt that their listening had improved, in many cases dramatically, once they had grown used to the local accent. Gains in speaking were less even. Those who were the only guest in their household made rapid progress, whereas those placed in pairs admitted that they had often slipped back into their own language. The separate language classes were considered the least useful element, since they differed little from what we do at home.\n\n**Suggested changes**\nFor future visits, I would recommend:\n• placing one student with each family, except where someone is especially anxious\n• replacing the language classes with a project carried out jointly with Irish pupils\n• arranging two video calls with host families before departure, to break the ice.\n\n**Conclusion**\nThe visit was enjoyable and, on the whole, productive. What made the difference was not the number of hours spent studying English but the number of hours in which there was no alternative to using it.","notas":["A avaliação separa habilidades (compreensão oral e fala) e explica a diferença entre alunos. 'We improved a lot' não avaliaria nada.","A fonte é dita com naturalidade: conversa com o grupo na volta.","As recomendações derivam dos achados: um aluno por família, projeto conjunto no lugar da aula comum.","'Gains in speaking were less even' é nominalização enxuta, típica de relatório.","A conclusão oferece uma ideia útil ao professor, construída em 'not... but...' com paralelismo."]}]},
-{"ctx":"Your former English teacher, Mrs Holloway, is collecting letters from past students to read aloud to her final-year class. She would like the letters to **describe what you have done since leaving school**, **mention something you wish you had known at their age**, and **give the class some advice about the year ahead**.\n\nWrite your **letter**.","itens":[{"tipo":"escrita","n":1,"genero":"letter","min":220,"max":260,"tempo":45,"licao":"w-cae-letter","modelo":"Dear Mrs Holloway and everyone in Room 12,\n\nIf the radiator by the window still makes that knocking noise, please give it my regards. I sat next to it for a whole year.\n\nI left school four years ago with a place to study law and a very clear plan. The plan lasted until November. I disliked almost everything about the course, apart from the free coffee, and it took me until spring to admit it to my parents. Since then I have worked in a hotel kitchen, spent eight months in Lisbon and started a degree in food science, which I'm due to finish next summer. It wasn't the direct route, but I wouldn't swap it.\n\nWhat I wish I had known at your age is that changing your mind isn't the same as failing. I wasted months feeling ashamed, when I could simply have asked someone for help. Nobody, as it turned out, was nearly as disappointed in me as I had imagined.\n\nSo here's my advice, for what it's worth. Choose a course because of what you'd be doing on an ordinary Wednesday, not because of how it sounds at a family party. Talk to people who actually do the job. And don't let the exams swallow the whole year: go to the concerts, join in the terrible end-of-term play and be kind to one another in May, when everybody's tired.\n\nOne last thing. Hand your essays in on time. Mrs Holloway pretends not to mind, but she does.\n\nWarmest wishes to you all,\nBianca Torres","notas":["O destinatário é duplo (professora e turma) e a carta será lida em voz alta. A saudação e a piada do aquecedor falam com os dois.","Os três pedidos aparecem em ordem, com a história pessoal servindo de prova para o conselho.","'what you'd be doing on an ordinary Wednesday' torna o conselho concreto e original.","Registro amistoso com gramática rica: 'What I wish I had known...', 'when I could simply have asked', 'which I'm due to finish'.","O fecho volta à professora com afeto e humor, sem lição de moral."]}]}
-]},
-
-{"id":"cae-w2-22","titulo":"Learning by doing","blocos":[
-{"ctx":"You see this announcement on an English-language education website:\n\n**Did you finish it?**\n\n*Thousands of people sign up for online courses, but few complete them. Send us a review of an online course you have taken. What did it teach, how well was it designed, and what kind of learner would be able to follow it to the end?*\n\nWrite your **review**.","itens":[{"tipo":"escrita","n":1,"genero":"review","min":220,"max":260,"tempo":45,"licao":"w-cae-review","modelo":"**Drawing for People Who Can't**\n\nI should confess that this is the fifth online course I have started and the first I have finished. Something, clearly, was done right.\n\nThe course promises that after six weeks you will be able to draw a recognisable human face, and it keeps its word, though my sister may disagree about hers. Each week consists of four videos of about ten minutes, a daily exercise and a feedback session in which you post your work and comment on two other people's. There are no long introductions and no background music. The teacher, Ilse Brandt, simply sits down, picks up a pencil and makes a mistake, which she then shows you how to correct.\n\nThat is the secret of the design. By making errors on purpose, Brandt removes the fear that stops most adults from drawing at all. The weekly comments are equally clever, because knowing that a retired postman in Finland is waiting to see your attempt at an ear is a powerful reason to get on with it.\n\nThere are flaws. The section on shadows is rushed, and anyone hoping for personal guidance from Brandt herself will be disappointed, as she appears only in the videos.\n\nWho would reach the end? People with twenty minutes a day, I would say, rather than those with a free weekend, since the exercises lose their value if you do them all at once. If you are patient with yourself and don't mind strangers seeing your worst work, sign up. You may even learn to like it.","notas":["A confissão inicial (quinto curso, primeiro concluído) responde de imediato ao título do anúncio.","O desenho do curso é avaliado pelo efeito no aluno: erro proposital tira o medo, colega à espera cria compromisso.","'a retired postman in Finland is waiting to see your attempt at an ear' prova o ponto com imagem específica.","O perfil de quem termina é útil e nada óbvio: vinte minutos por dia, não um fim de semana livre.","Pergunta retórica usada uma vez como transição: 'Who would reach the end?'."]}]},
-{"ctx":"A colleague from another branch of your company, Sofie, is going to work in your city for a year. You have never met, but you have been asked to help her. She has written to you asking **which area she should live in**, **what might surprise her about living there**, and **how she can get to know people outside work**.\n\nWrite your **email** in reply.","itens":[{"tipo":"escrita","n":1,"genero":"email","min":220,"max":260,"tempo":45,"licao":"w-cae-letter","modelo":"Dear Sofie,\n\nWelcome in advance! I was really pleased to hear you'll be joining us in January, and I'm happy to help in any way I can.\n\nLet's start with where to live. Most newcomers head for the centre, but I'd think twice about that, as it's expensive and surprisingly dead at weekends. You might prefer Santa Clara. It's a fifteen-minute tram ride from the office, there's a market on Saturdays, and you can still find a decent one-bedroom flat for a sensible price. If you'd rather be near the river, São Bento is lovely too, though it does get flooded with tourists in summer.\n\nAs for surprises, the main one is probably the timetable. People eat late, shops close for lunch, and a dinner invitation for eight means nobody will expect you before half past. Don't be put off, either, if colleagues ask about your family within five minutes of meeting you. It's friendliness, not nosiness. And do bring a warm jumper: the houses are built for August, not for January.\n\nGetting to know people takes a little effort, but less than you might fear. The company has a five-a-side football team of very mixed ability, and there's a choir on Tuesday evenings that would welcome anyone with a pulse. I'd also recommend a language class, even if your Portuguese is good, simply because everyone there is looking for friends as well.\n\nWould you like me to look at a couple of flats for you before you arrive? Just let me know your budget.\n\nBest wishes,\nRenata","notas":["As duas nunca se viram, então o tom fica entre o profissional e o caloroso: 'Dear Sofie' e 'Best wishes', com contrações no corpo.","Cada resposta traz razão e alternativa (Santa Clara ou São Bento), o que ajuda a decidir.","'It's friendliness, not nosiness' explica diferença cultural sem estereótipo pesado.","Conselhos com graus de força: 'I'd think twice about that', 'You might prefer', 'do bring a warm jumper'.","A oferta final é concreta e termina com pergunta, como em troca real de e-mails."]}]},
-{"ctx":"Your town has a small community centre which is hardly used during the day. The manager has asked for proposals for new activities that would be useful to local people. You would like to suggest a regular repair workshop where people can have broken objects mended. In your proposal, you should **explain how the workshop would operate**, **say what benefits it would bring**, and **describe what support you would need from the centre**.\n\nWrite your **proposal**.","itens":[{"tipo":"escrita","n":1,"genero":"proposal","min":220,"max":260,"tempo":45,"licao":"w-cae-proposal","modelo":"**Mend It Mondays**\n\n**Introduction**\nMost homes contain at least one lamp, toaster or coat that is waiting to be repaired and never will be. I propose a weekly workshop at which such things could be given a second life.\n\n**How it would operate**\nThe workshop would take place every Monday from ten to one. Visitors would bring an object and sit down beside a volunteer, who would not simply repair it but show them how it is done. Three people have already offered their skills: a retired electrician, a dressmaker and a bicycle enthusiast. There would be no charge, although visitors would pay for any new parts and could leave a donation. Should an object prove beyond repair, the volunteer would explain why and how to recycle it.\n\n**Benefits**\nThe most obvious gain is financial, as replacing household goods is a heavy expense for many families. Less waste would be sent to landfill. I believe, however, that the greatest benefit would be social. A broken radio is an excellent excuse for a conversation, and people who would never attend a coffee morning might well come for this.\n\n**Support required**\nWe would need the use of the main hall, six tables, access to electricity and a cupboard in which tools could be locked away. The centre could also help by advertising the workshop in its newsletter and confirming that its insurance covers the activity.\n\n**Conclusion**\nI suggest a trial period of three months, starting in September. At worst, the centre would have lent us a room that stands empty anyway.","notas":["Nome curto e aliterado no título ajuda a vender a ideia.","O funcionamento responde às dúvidas do gerente: horário, custo, quem conserta, o que fazer quando não tem conserto.","Os benefícios sobem de importância (dinheiro, lixo, convívio) e o último é o mais adequado a um centro comunitário.","Lembrar do seguro mostra senso prático e responde a 'what support you would need' além do óbvio.","'Should an object prove beyond repair' é condicional formal que condensa uma ressalva."]}]}
-]},
-
-{"id":"cae-w2-23","titulo":"Out and about","blocos":[
-{"ctx":"The council in the town where you live is worried that teenagers have nowhere to go in the evenings. A council officer has asked you to write a report. In your report, you should **describe what is available to teenagers at the moment**, **explain why they do not use it more**, and **recommend how the council should spend a limited amount of money**.\n\nWrite your **report**.","itens":[{"tipo":"escrita","n":1,"genero":"report","min":220,"max":260,"tempo":45,"licao":"w-cae-report","modelo":"**Evening facilities for teenagers in Wexcombe**\n\n**Introduction**\nThis report considers what the town offers thirteen- to eighteen-year-olds after six in the evening and how a small budget might best be used. I spoke to pupils at both secondary schools and visited each of the facilities mentioned.\n\n**Present facilities**\nThe leisure centre has a swimming pool and a gym. There is a youth club in Mill Road which opens on Wednesdays, and a skate park behind the railway station. The town's only cinema closed two years ago.\n\n**Reasons for low use**\nIt would be wrong to conclude that teenagers are not interested. The gym does not admit anyone under sixteen, and the pool is reserved for clubs on most evenings. The youth club is well liked, but its activities are aimed at younger children. The skate park, although popular in summer, has no lighting, and several girls said that they did not feel safe there. Transport is a further obstacle for those living outside the centre.\n\n**Recommendations**\nAs funds are limited, I would advise against building anything new. The money would be better spent on:\n• lighting and two benches at the skate park\n• a second evening at the youth club, planned and run by over-fifteens\n• one pool session a week for teenagers only.\n\nOf these, the extra evening at the youth club should come first, since it would benefit the greatest number.\n\n**Conclusion**\nWexcombe has more to offer its teenagers than they, or the council, may realise. It is largely a question of opening doors that are at present closed.","notas":["'limited amount of money' conduz a recomendação: nada de obra nova, só melhor uso do que existe, com prioridade declarada.","A causa do problema é investigada lugar por lugar (idade mínima, reserva para clubes, falta de luz).","'It would be wrong to conclude that...' corrige a suposição do leitor com educação.","'I would advise against building anything new' usa preposição mais gerúndio, erro frequente de brasileiros quando escrevem 'advise to not build'.","A imagem das portas fecha o texto ligada ao conteúdo real (horários e acesso)."]}]},
-{"ctx":"Your local English-language newspaper has reported that a three-day music festival may be held in the largest park in your town next summer. Readers have been asked to write in with their views. Write a letter to the newspaper in which you **say whether you support the plan**, **respond to the worries that some residents have expressed**, and **suggest conditions that the organisers should have to accept**.\n\nWrite your **letter**.","itens":[{"tipo":"escrita","n":1,"genero":"letter","min":220,"max":260,"tempo":45,"licao":"w-cae-letter","modelo":"Dear Editor,\n\nMy bedroom window looks straight onto Queen's Park, so if anybody has a right to complain about a festival there, I do. I would like to use this letter to welcome it instead.\n\nFor most of the year, young people here travel fifty miles to hear live music, and spend their money there. A festival would reverse the flow, if only for a weekend. Hotels, cafés and taxi drivers would all profit, and local bands might finally play to an audience larger than their own families.\n\nThat is not to dismiss the concerns raised in your columns last week. Mr Pryce is quite right that the grass took a year to recover from the circus, and I understand why parents of small children dread three nights of noise. These are arguments for organising the event properly, however, not for refusing it.\n\nPermission should be granted, in my opinion, on four conditions. The music must stop at eleven, without exception. The organisers should pay a deposit large enough to restore the park, to be returned only after an inspection. The playground and the rose garden should remain open to the public throughout. Lastly, households in the surrounding streets ought to be given free tickets, which would turn at least some opponents into guests.\n\nA town that says no to everything is wonderfully quiet, and its young people leave as soon as they can. I would rather put up with three noisy nights a year.\n\nYours faithfully,\nHugo Sampaio","notas":["A primeira frase dá autoridade ao autor e quebra a expectativa: quem mais teria razão para reclamar é a favor.","As preocupações são citadas com justiça, até com nome, e reinterpretadas: 'arguments for organising the event properly, not for refusing it'.","As condições são exigíveis e variam os modais: 'must stop', 'should pay', 'ought to be given'.","'That is not to dismiss the concerns' é concessão formal muito útil em carta ao editor.","O contraste final entre silêncio e saída dos jovens explica por que vale tolerar o barulho."]}]},
-{"ctx":"You see this announcement on an English-language travel website:\n\n**Slow journeys**\n\n*Have you taken a long train journey, by day or by night? Write us a review. Describe what it was like on board, say whether it was worth the time and money compared with flying, and tell us what our readers should know before they book.*\n\nWrite your **review**.","itens":[{"tipo":"escrita","n":1,"genero":"review","min":220,"max":260,"tempo":45,"licao":"w-cae-review","modelo":"**The night train to Marrow Bay**\n\nAt ten past nine in the evening, a man in a slightly crumpled uniform asked me what I would like for breakfast. I knew then that I was not at an airport.\n\nThe sleeper covers the six hundred miles to the coast in eleven hours, stopping at places whose names you will only half hear. I had booked a two-berth cabin, which is roughly the size of a wardrobe but ingeniously arranged, with a folding basin, reading lamps and hooks in all the right places. Dinner in the restaurant car was simple and hot. What stays with me, though, is waking at five to find the sea running along beside the window.\n\nIs it worth it? On paper, a flight wins easily: it takes ninety minutes and can cost half as much. Once you add the bus to the airport, the queues and a night in a hotel, the gap in both time and price narrows considerably. And nobody has ever described a queue for security as the best part of their holiday.\n\nThat said, it is not for everyone. The train sways, doors bang, and I slept for perhaps five hours. If you are tall, ask for the lower bunk. Take earplugs, a bottle of water and slippers, and reserve at least two months ahead, since cabins sell out quickly in summer. Second-class seats are cheaper but do not recline, and those who had chosen them looked dreadful by morning.\n\nI flew home. I regretted it before we had left the ground.","notas":["A pergunta sobre o café da manhã situa o leitor e já compara trem e avião sem dizer 'trains are better than planes'.","A comparação de custo é honesta: admite que o voo ganha no papel e refaz a conta com deslocamento e hotel.","Informação prática em quantidade certa (beliche, tampão de ouvido, antecedência), como pede 'what readers should know'.","'What stays with me, though, is waking at five to find...' usa clivada para destacar o melhor momento.","Duas frases curtas no fim dão o veredito por meio de uma ação."]}]}
-]},
-
-{"id":"cae-w2-24","titulo":"Decisions, decisions","blocos":[
-{"ctx":"You have received an email from an English-speaking friend, Jonah, who is in his last year at school:\n\n*Everyone here is applying to university, but I'm seriously thinking of taking a year off first. My parents think I'd just lie on the sofa. You took a year out, didn't you? What did you actually do with it? Do you think it was a good idea, looking back? And how can I convince my mum and dad?*\n\nWrite your **email** in reply.","itens":[{"tipo":"escrita","n":1,"genero":"email","min":220,"max":260,"tempo":45,"licao":"w-cae-letter","modelo":"Hey Jonah,\n\nYour parents may have a point, you know. I've seen you with that sofa. But I don't think the idea is crazy, so let me tell you how it went for me.\n\nThe first two months were a disaster. I'd pictured myself crossing South America, and in fact I was stacking shelves in my uncle's shop because I hadn't saved a penny. It turned out to be the making of me, though. By February I'd got enough together to go and work on a farm in Chile, where I looked after goats, learnt to drive a tractor and picked up more Spanish than in five years at school. I came home broke, sunburnt and about three years older.\n\nWas it a good idea? For me, definitely. I'd been planning to study economics, mostly because my friends were, and the farm made me realise I wanted to be a vet. On the other hand, my cousin did the same thing with no plan whatsoever and spent the year playing video games, so it does depend on you.\n\nAs far as your mum and dad are concerned, don't argue: show them something on paper. Work out what you'd do month by month, how you'd pay for it and when you'd be back. Better still, apply to university now and ask for your place to be held for a year. Many places will agree to that, and it'll put their minds at rest.\n\nRing me if you want to talk it over. And get off that sofa!\n\nCheers,\nVítor","notas":["Resposta às três perguntas do amigo mais a preocupação dos pais, que volta na abertura e no fecho.","A narrativa tem altos e baixos: começar pelo fracasso inicial soa sincero e dá o que contar.","'It turned out to be the making of me' e 'put their minds at rest' são expressões idiomáticas no lugar natural.","Opinião equilibrada: para ele valeu, para o primo não, 'so it does depend on you'.","Informalidade constante sem erro: contrações, 'broke', 'Better still', 'Ring me'."]}]},
-{"ctx":"Your English class has raised some money for an end-of-year trip, but not everyone agrees about where to go. Your teacher has asked for proposals. In your proposal, you should **recommend a destination and describe what the class would do there**, **explain how the trip would suit people with different interests**, and **show that it can be done on a small budget**.\n\nWrite your **proposal**.","itens":[{"tipo":"escrita","n":1,"genero":"proposal","min":220,"max":260,"tempo":45,"licao":"w-cae-proposal","modelo":"**End-of-year trip: two days in Aldermere**\n\n**Introduction**\nThe discussions so far have divided the class into those who want culture, those who want fresh air and those who mainly want lunch. This proposal recommends a destination which can satisfy all three.\n\n**Where and what**\nAldermere is a small lakeside town an hour and a half away by train. On the first morning, we would explore the old quarter in teams, following a treasure hunt written in English by two volunteers from the class. The afternoon would be free for a boat trip or a visit to the castle. We would spend the night at the youth hostel, where there is a kitchen large enough for us to cook together. On the second day, a guided walk around the lake would bring us back in time for the four o'clock train.\n\n**Something for everyone**\nThe castle and its library would appeal to those keen on history, while the lake offers swimming and rowing. Anyone who prefers to do very little can do it beautifully on the shore. As the walk is flat, nobody would be excluded.\n\n**Cost**\nWe have raised €900 for eighteen people, or €50 each. Group train tickets come to €16 per person, the hostel charges €22 and food for our shared dinner should cost no more than €7. This would leave €5 each towards the boat or the castle.\n\n**Conclusion**\nAldermere is near, affordable and varied. If the class approves, I am willing to make the bookings this week, while the group discount is still available.","notas":["A conta fecha: 900 dividido por 18 dá 50, e 16 + 22 + 7 + 5 = 50. Confira a soma antes de entregar.","As divergências da turma viram estrutura: três grupos na introdução, atendidos na seção 'Something for everyone'.","O programa é narrado por período do dia, com 'would' constante, e o leitor visualiza a viagem.","'can do it beautifully on the shore' traz humor leve aceitável entre colegas e professor.","A oferta de fazer as reservas e o prazo do desconto criam motivo para decidir logo."]}]},
-{"ctx":"You see this announcement in an English-language music magazine:\n\n**Were you there?**\n\n*We are looking for reviews of live concerts for our website. Tell us about a concert you have been to: the performers, the place and the audience. Was it better than listening to the same music at home, and would you go and see the performers again?*\n\nWrite your **review**.","itens":[{"tipo":"escrita","n":1,"genero":"review","min":220,"max":260,"tempo":45,"licao":"w-cae-review","modelo":"**The Rowan Street Quartet, Eastgate Swimming Baths**\n\nYou read that correctly. The pool was drained in the 1990s, and now the audience sits on cushions on the tiled floor while the musicians play from the edge of the deep end. It sounds like a joke. It also sounds wonderful.\n\nThe quartet, three sisters and a long-suffering cousin, play folk tunes from around the Baltic on two violins, a cello and an accordion. On their recordings they are polite and slightly chilly. In front of four hundred people they are another band entirely. They stamp, they shout to each other across the water that is no longer there, and halfway through the second half the eldest sister broke a string and turned the repair into a five-minute comedy.\n\nMuch of the pleasure came from the crowd. I had expected serious folk enthusiasts, and there were some, but there were also grandparents, toddlers and a whole rowing club. By the final number everyone was on their feet, which is no easy matter on a sloping floor.\n\nNot everything was perfect. Those at the shallow end saw little but the backs of heads, and the queue for the only bar was longer than some of the songs.\n\nCould I have stayed at home with the album? I tried that the following evening and turned it off after ten minutes: the notes were all there, but the evening was not. I have already bought a ticket for their return in May. Arrive early and head for the deep end.","notas":["O local inusitado abre o texto e continua útil até a última linha ('head for the deep end').","A comparação com a gravação aparece duas vezes, na descrição e na conclusão, porque é pergunta direta do anúncio.","Artistas, lugar e público têm cada um seu espaço. Falar só da música deixaria Content incompleto.","'the notes were all there, but the evening was not' responde à pergunta com economia e elipse.","Ritmo variado: frases de quatro palavras ao lado de períodos longos."]}]}
-]}
-]}
+{
+ "parte": "cae-w2",
+ "conjuntos": [
+  {
+   "id": "cae-w2-21",
+   "titulo": "Back to school",
+   "blocos": [
+    {
+     "ctx": "The company which runs the canteen at your college is about to renew its contract, and the college would like the food on offer to be healthier. Students have been invited to send in proposals. In your proposal, you should say what is unsatisfactory about the present menu, suggest changes that would be both healthy and popular, and explain how students could be involved in the decisions.\n\nWrite your proposal.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "proposal",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-proposal",
+       "modelo": "**A healthier canteen that people actually want to use**\n\n**Introduction**\nThe renewal of the catering contract gives the college a rare opportunity. This proposal suggests improvements to the menu and a way of making sure that they last.\n\n**The present menu**\nChips are available every day; fresh fruit is not. The single vegetarian option has been cheese pasta for as long as anyone can remember, and the salad bar, though well intentioned, is usually empty by the time the second group of students arrives. Consequently, many of us walk to the nearest takeaway, which is good for neither our health nor the canteen's income.\n\n**Suggested changes**\nRemoving popular dishes would only cause resentment. It would be wiser to improve them, for example by baking potatoes instead of frying them or offering bean burgers as well as beef. I would also recommend a daily soup, prepared on the premises and sold with bread at a price that competes with a chocolate bar. Finally, fruit should be placed beside the till, where hungry people wait, rather than in a corner.\n\n**Involving students**\nI propose that the contract include two conditions. A small panel of students should taste and score new dishes every month, and the results should be displayed in the canteen. One day a week should also be given over to recipes sent in by students, who come from more than twenty countries.\n\n**Conclusion**\nHealthy food is of no benefit to anyone if it is left on the plate. By asking students first, the college can avoid that waste.",
+       "notas": [
+        "'Chips are available every day; fresh fruit is not' prova o problema com ponto e vírgula e elipse. Nove palavras fazem o trabalho de um parágrafo.",
+        "'both healthy and popular' guia as sugestões: melhorar o que já vende em vez de proibir.",
+        "A participação dos alunos vira cláusula de contrato, o que liga a ideia ao contexto da renovação.",
+        "Paralelos corretos: 'good for neither our health nor the canteen's income'.",
+        "O fecho dá um motivo prático para ouvir os alunos, sem repetir a lista."
+       ]
+      }
+     ]
+    },
+    {
+     "ctx": "You recently took part in a two-week language exchange visit to a school in another country with a group from your college. The teacher in charge, who was unable to travel with you, has asked you for a report. In your report, you should describe the programme of the visit, assess how much it improved participants' language skills, and suggest what should be changed before the next visit.\n\nWrite your report.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "report",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-report",
+       "modelo": "**Exchange visit to Ballyfinnan, Ireland, 7 to 20 March**\n\n**Introduction**\nThe following report covers the recent visit by sixteen members of our college to Ballyfinnan School. It is based on conversations with the whole group on the journey home.\n\n**Programme**\nMornings were devoted to lessons, partly in separate language classes and partly alongside Irish pupils in subjects such as history and music. In the afternoons there were organised activities, including a boat trip, a cookery session and a visit to a local radio station. Evenings and weekends were spent with host families.\n\n**Progress in English**\nAll sixteen participants felt that their listening had improved, in many cases dramatically, once they had grown used to the local accent. Gains in speaking were less even. Those who were the only guest in their household made rapid progress, whereas those placed in pairs admitted that they had often slipped back into their own language. The separate language classes were considered the least useful element, since they differed little from what we do at home.\n\n**Suggested changes**\nFor future visits, I would recommend:\n• placing one student with each family, except where someone is especially anxious\n• replacing the language classes with a project carried out jointly with Irish pupils\n• arranging two video calls with host families before departure, to break the ice.\n\n**Conclusion**\nThe visit was enjoyable and, on the whole, productive. What made the difference was not the number of hours spent studying English but the number of hours in which there was no alternative to using it.",
+       "notas": [
+        "A avaliação separa habilidades (compreensão oral e fala) e explica a diferença entre alunos. 'We improved a lot' não avaliaria nada.",
+        "A fonte é dita com naturalidade: conversa com o grupo na volta.",
+        "As recomendações derivam dos achados: um aluno por família, projeto conjunto no lugar da aula comum.",
+        "'Gains in speaking were less even' é nominalização enxuta, típica de relatório.",
+        "A conclusão oferece uma ideia útil ao professor, construída em 'not... but...' com paralelismo."
+       ]
+      }
+     ]
+    },
+    {
+     "ctx": "Your former English teacher, Mrs Holloway, is collecting letters from past students to read aloud to her final-year class. She would like the letters to describe what you have done since leaving school, mention something you wish you had known at their age, and give the class some advice about the year ahead.\n\nWrite your letter.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "letter",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-letter",
+       "modelo": "Dear Mrs Holloway and everyone in Room 12,\n\nIf the radiator by the window still makes that knocking noise, please give it my regards. I sat next to it for a whole year.\n\nI left school four years ago with a place to study law and a very clear plan. The plan lasted until November. I disliked almost everything about the course, apart from the free coffee, and it took me until spring to admit it to my parents. Since then I have worked in a hotel kitchen, spent eight months in Lisbon and started a degree in food science, which I'm due to finish next summer. It wasn't the direct route, but I wouldn't swap it.\n\nWhat I wish I had known at your age is that changing your mind isn't the same as failing. I wasted months feeling ashamed, when I could simply have asked someone for help. Nobody, as it turned out, was nearly as disappointed in me as I had imagined.\n\nSo here's my advice, for what it's worth. Choose a course because of what you'd be doing on an ordinary Wednesday, not because of how it sounds at a family party. Talk to people who actually do the job. And don't let the exams swallow the whole year: go to the concerts, join in the terrible end-of-term play and be kind to one another in May, when everybody's tired.\n\nOne last thing. Hand your essays in on time. Mrs Holloway pretends not to mind, but she does.\n\nWarmest wishes to you all,\nBianca Torres",
+       "notas": [
+        "O destinatário é duplo (professora e turma) e a carta será lida em voz alta. A saudação e a piada do aquecedor falam com os dois.",
+        "Os três pedidos aparecem em ordem, com a história pessoal servindo de prova para o conselho.",
+        "'what you'd be doing on an ordinary Wednesday' torna o conselho concreto e original.",
+        "Registro amistoso com gramática rica: 'What I wish I had known...', 'when I could simply have asked', 'which I'm due to finish'.",
+        "O fecho volta à professora com afeto e humor, sem lição de moral."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cae-w2-22",
+   "titulo": "Learning by doing",
+   "blocos": [
+    {
+     "ctx": "You see this announcement on an English-language education website:\n\nDid you finish it?\n\n*Thousands of people sign up for online courses, but few complete them. Send us a review of an online course you have taken. What did it teach, how well was it designed, and what kind of learner would be able to follow it to the end?*\n\nWrite your review.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "review",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-review",
+       "modelo": "**Drawing for People Who Can't**\n\nI should confess that this is the fifth online course I have started and the first I have finished. Something, clearly, was done right.\n\nThe course promises that after six weeks you will be able to draw a recognisable human face, and it keeps its word, though my sister may disagree about hers. Each week consists of four videos of about ten minutes, a daily exercise and a feedback session in which you post your work and comment on two other people's. There are no long introductions and no background music. The teacher, Ilse Brandt, simply sits down, picks up a pencil and makes a mistake, which she then shows you how to correct.\n\nThat is the secret of the design. By making errors on purpose, Brandt removes the fear that stops most adults from drawing at all. The weekly comments are equally clever, because knowing that a retired postman in Finland is waiting to see your attempt at an ear is a powerful reason to get on with it.\n\nThere are flaws. The section on shadows is rushed, and anyone hoping for personal guidance from Brandt herself will be disappointed, as she appears only in the videos.\n\nWho would reach the end? People with twenty minutes a day, I would say, rather than those with a free weekend, since the exercises lose their value if you do them all at once. If you are patient with yourself and don't mind strangers seeing your worst work, sign up. You may even learn to like it.",
+       "notas": [
+        "A confissão inicial (quinto curso, primeiro concluído) responde de imediato ao título do anúncio.",
+        "O desenho do curso é avaliado pelo efeito no aluno: erro proposital tira o medo, colega à espera cria compromisso.",
+        "'a retired postman in Finland is waiting to see your attempt at an ear' prova o ponto com imagem específica.",
+        "O perfil de quem termina é útil e nada óbvio: vinte minutos por dia, não um fim de semana livre.",
+        "Pergunta retórica usada uma vez como transição: 'Who would reach the end?'."
+       ]
+      }
+     ]
+    },
+    {
+     "ctx": "A colleague from another branch of your company, Sofie, is going to work in your city for a year. You have never met, but you have been asked to help her. She has written to you asking which area she should live in, what might surprise her about living there, and how she can get to know people outside work.\n\nWrite your email in reply.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "email",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-letter",
+       "modelo": "Dear Sofie,\n\nWelcome in advance! I was really pleased to hear you'll be joining us in January, and I'm happy to help in any way I can.\n\nLet's start with where to live. Most newcomers head for the centre, but I'd think twice about that, as it's expensive and surprisingly dead at weekends. You might prefer Santa Clara. It's a fifteen-minute tram ride from the office, there's a market on Saturdays, and you can still find a decent one-bedroom flat for a sensible price. If you'd rather be near the river, São Bento is lovely too, though it does get flooded with tourists in summer.\n\nAs for surprises, the main one is probably the timetable. People eat late, shops close for lunch, and a dinner invitation for eight means nobody will expect you before half past. Don't be put off, either, if colleagues ask about your family within five minutes of meeting you. It's friendliness, not nosiness. And do bring a warm jumper: the houses are built for August, not for January.\n\nGetting to know people takes a little effort, but less than you might fear. The company has a five-a-side football team of very mixed ability, and there's a choir on Tuesday evenings that would welcome anyone with a pulse. I'd also recommend a language class, even if your Portuguese is good, simply because everyone there is looking for friends as well.\n\nWould you like me to look at a couple of flats for you before you arrive? Just let me know your budget.\n\nBest wishes,\nRenata",
+       "notas": [
+        "As duas nunca se viram, então o tom fica entre o profissional e o caloroso: 'Dear Sofie' e 'Best wishes', com contrações no corpo.",
+        "Cada resposta traz razão e alternativa (Santa Clara ou São Bento), o que ajuda a decidir.",
+        "'It's friendliness, not nosiness' explica diferença cultural sem estereótipo pesado.",
+        "Conselhos com graus de força: 'I'd think twice about that', 'You might prefer', 'do bring a warm jumper'.",
+        "A oferta final é concreta e termina com pergunta, como em troca real de e-mails."
+       ]
+      }
+     ]
+    },
+    {
+     "ctx": "Your town has a small community centre which is hardly used during the day. The manager has asked for proposals for new activities that would be useful to local people. You would like to suggest a regular repair workshop where people can have broken objects mended. In your proposal, you should explain how the workshop would operate, say what benefits it would bring, and describe what support you would need from the centre.\n\nWrite your proposal.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "proposal",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-proposal",
+       "modelo": "**Mend It Mondays**\n\n**Introduction**\nMost homes contain at least one lamp, toaster or coat that is waiting to be repaired and never will be. I propose a weekly workshop at which such things could be given a second life.\n\n**How it would operate**\nThe workshop would take place every Monday from ten to one. Visitors would bring an object and sit down beside a volunteer, who would not simply repair it but show them how it is done. Three people have already offered their skills: a retired electrician, a dressmaker and a bicycle enthusiast. There would be no charge, although visitors would pay for any new parts and could leave a donation. Should an object prove beyond repair, the volunteer would explain why and how to recycle it.\n\n**Benefits**\nThe most obvious gain is financial, as replacing household goods is a heavy expense for many families. Less waste would be sent to landfill. I believe, however, that the greatest benefit would be social. A broken radio is an excellent excuse for a conversation, and people who would never attend a coffee morning might well come for this.\n\n**Support required**\nWe would need the use of the main hall, six tables, access to electricity and a cupboard in which tools could be locked away. The centre could also help by advertising the workshop in its newsletter and confirming that its insurance covers the activity.\n\n**Conclusion**\nI suggest a trial period of three months, starting in September. At worst, the centre would have lent us a room that stands empty anyway.",
+       "notas": [
+        "Nome curto e aliterado no título ajuda a vender a ideia.",
+        "O funcionamento responde às dúvidas do gerente: horário, custo, quem conserta, o que fazer quando não tem conserto.",
+        "Os benefícios sobem de importância (dinheiro, lixo, convívio) e o último é o mais adequado a um centro comunitário.",
+        "Lembrar do seguro mostra senso prático e responde a 'what support you would need' além do óbvio.",
+        "'Should an object prove beyond repair' é condicional formal que condensa uma ressalva."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cae-w2-23",
+   "titulo": "Out and about",
+   "blocos": [
+    {
+     "ctx": "The council in the town where you live is worried that teenagers have nowhere to go in the evenings. A council officer has asked you to write a report. In your report, you should describe what is available to teenagers at the moment, explain why they do not use it more, and recommend how the council should spend a limited amount of money.\n\nWrite your report.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "report",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-report",
+       "modelo": "**Evening facilities for teenagers in Wexcombe**\n\n**Introduction**\nThis report considers what the town offers thirteen- to eighteen-year-olds after six in the evening and how a small budget might best be used. I spoke to pupils at both secondary schools and visited each of the facilities mentioned.\n\n**Present facilities**\nThe leisure centre has a swimming pool and a gym. There is a youth club in Mill Road which opens on Wednesdays, and a skate park behind the railway station. The town's only cinema closed two years ago.\n\n**Reasons for low use**\nIt would be wrong to conclude that teenagers are not interested. The gym does not admit anyone under sixteen, and the pool is reserved for clubs on most evenings. The youth club is well liked, but its activities are aimed at younger children. The skate park, although popular in summer, has no lighting, and several girls said that they did not feel safe there. Transport is a further obstacle for those living outside the centre.\n\n**Recommendations**\nAs funds are limited, I would advise against building anything new. The money would be better spent on:\n• lighting and two benches at the skate park\n• a second evening at the youth club, planned and run by over-fifteens\n• one pool session a week for teenagers only.\n\nOf these, the extra evening at the youth club should come first, since it would benefit the greatest number.\n\n**Conclusion**\nWexcombe has more to offer its teenagers than they, or the council, may realise. It is largely a question of opening doors that are at present closed.",
+       "notas": [
+        "'limited amount of money' conduz a recomendação: nada de obra nova, só melhor uso do que existe, com prioridade declarada.",
+        "A causa do problema é investigada lugar por lugar (idade mínima, reserva para clubes, falta de luz).",
+        "'It would be wrong to conclude that...' corrige a suposição do leitor com educação.",
+        "'I would advise against building anything new' usa preposição mais gerúndio, erro frequente de brasileiros quando escrevem 'advise to not build'.",
+        "A imagem das portas fecha o texto ligada ao conteúdo real (horários e acesso)."
+       ]
+      }
+     ]
+    },
+    {
+     "ctx": "Your local English-language newspaper has reported that a three-day music festival may be held in the largest park in your town next summer. Readers have been asked to write in with their views. Write a letter to the newspaper in which you say whether you support the plan, respond to the worries that some residents have expressed, and suggest conditions that the organisers should have to accept.\n\nWrite your letter.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "letter",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-letter",
+       "modelo": "Dear Editor,\n\nMy bedroom window looks straight onto Queen's Park, so if anybody has a right to complain about a festival there, I do. I would like to use this letter to welcome it instead.\n\nFor most of the year, young people here travel fifty miles to hear live music, and spend their money there. A festival would reverse the flow, if only for a weekend. Hotels, cafés and taxi drivers would all profit, and local bands might finally play to an audience larger than their own families.\n\nThat is not to dismiss the concerns raised in your columns last week. Mr Pryce is quite right that the grass took a year to recover from the circus, and I understand why parents of small children dread three nights of noise. These are arguments for organising the event properly, however, not for refusing it.\n\nPermission should be granted, in my opinion, on four conditions. The music must stop at eleven, without exception. The organisers should pay a deposit large enough to restore the park, to be returned only after an inspection. The playground and the rose garden should remain open to the public throughout. Lastly, households in the surrounding streets ought to be given free tickets, which would turn at least some opponents into guests.\n\nA town that says no to everything is wonderfully quiet, and its young people leave as soon as they can. I would rather put up with three noisy nights a year.\n\nYours faithfully,\nHugo Sampaio",
+       "notas": [
+        "A primeira frase dá autoridade ao autor e quebra a expectativa: quem mais teria razão para reclamar é a favor.",
+        "As preocupações são citadas com justiça, até com nome, e reinterpretadas: 'arguments for organising the event properly, not for refusing it'.",
+        "As condições são exigíveis e variam os modais: 'must stop', 'should pay', 'ought to be given'.",
+        "'That is not to dismiss the concerns' é concessão formal muito útil em carta ao editor.",
+        "O contraste final entre silêncio e saída dos jovens explica por que vale tolerar o barulho."
+       ]
+      }
+     ]
+    },
+    {
+     "ctx": "You see this announcement on an English-language travel website:\n\nSlow journeys\n\n*Have you taken a long train journey, by day or by night? Write us a review. Describe what it was like on board, say whether it was worth the time and money compared with flying, and tell us what our readers should know before they book.*\n\nWrite your review.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "review",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-review",
+       "modelo": "**The night train to Marrow Bay**\n\nAt ten past nine in the evening, a man in a slightly crumpled uniform asked me what I would like for breakfast. I knew then that I was not at an airport.\n\nThe sleeper covers the six hundred miles to the coast in eleven hours, stopping at places whose names you will only half hear. I had booked a two-berth cabin, which is roughly the size of a wardrobe but ingeniously arranged, with a folding basin, reading lamps and hooks in all the right places. Dinner in the restaurant car was simple and hot. What stays with me, though, is waking at five to find the sea running along beside the window.\n\nIs it worth it? On paper, a flight wins easily: it takes ninety minutes and can cost half as much. Once you add the bus to the airport, the queues and a night in a hotel, the gap in both time and price narrows considerably. And nobody has ever described a queue for security as the best part of their holiday.\n\nThat said, it is not for everyone. The train sways, doors bang, and I slept for perhaps five hours. If you are tall, ask for the lower bunk. Take earplugs, a bottle of water and slippers, and reserve at least two months ahead, since cabins sell out quickly in summer. Second-class seats are cheaper but do not recline, and those who had chosen them looked dreadful by morning.\n\nI flew home. I regretted it before we had left the ground.",
+       "notas": [
+        "A pergunta sobre o café da manhã situa o leitor e já compara trem e avião sem dizer 'trains are better than planes'.",
+        "A comparação de custo é honesta: admite que o voo ganha no papel e refaz a conta com deslocamento e hotel.",
+        "Informação prática em quantidade certa (beliche, tampão de ouvido, antecedência), como pede 'what readers should know'.",
+        "'What stays with me, though, is waking at five to find...' usa clivada para destacar o melhor momento.",
+        "Duas frases curtas no fim dão o veredito por meio de uma ação."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cae-w2-24",
+   "titulo": "Decisions, decisions",
+   "blocos": [
+    {
+     "ctx": "You have received an email from an English-speaking friend, Jonah, who is in his last year at school:\n\n*Everyone here is applying to university, but I'm seriously thinking of taking a year off first. My parents think I'd just lie on the sofa. You took a year out, didn't you? What did you actually do with it? Do you think it was a good idea, looking back? And how can I convince my mum and dad?*\n\nWrite your email in reply.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "email",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-letter",
+       "modelo": "Hey Jonah,\n\nYour parents may have a point, you know. I've seen you with that sofa. But I don't think the idea is crazy, so let me tell you how it went for me.\n\nThe first two months were a disaster. I'd pictured myself crossing South America, and in fact I was stacking shelves in my uncle's shop because I hadn't saved a penny. It turned out to be the making of me, though. By February I'd got enough together to go and work on a farm in Chile, where I looked after goats, learnt to drive a tractor and picked up more Spanish than in five years at school. I came home broke, sunburnt and about three years older.\n\nWas it a good idea? For me, definitely. I'd been planning to study economics, mostly because my friends were, and the farm made me realise I wanted to be a vet. On the other hand, my cousin did the same thing with no plan whatsoever and spent the year playing video games, so it does depend on you.\n\nAs far as your mum and dad are concerned, don't argue: show them something on paper. Work out what you'd do month by month, how you'd pay for it and when you'd be back. Better still, apply to university now and ask for your place to be held for a year. Many places will agree to that, and it'll put their minds at rest.\n\nRing me if you want to talk it over. And get off that sofa!\n\nCheers,\nVítor",
+       "notas": [
+        "Resposta às três perguntas do amigo mais a preocupação dos pais, que volta na abertura e no fecho.",
+        "A narrativa tem altos e baixos: começar pelo fracasso inicial soa sincero e dá o que contar.",
+        "'It turned out to be the making of me' e 'put their minds at rest' são expressões idiomáticas no lugar natural.",
+        "Opinião equilibrada: para ele valeu, para o primo não, 'so it does depend on you'.",
+        "Informalidade constante sem erro: contrações, 'broke', 'Better still', 'Ring me'."
+       ]
+      }
+     ]
+    },
+    {
+     "ctx": "Your English class has raised some money for an end-of-year trip, but not everyone agrees about where to go. Your teacher has asked for proposals. In your proposal, you should recommend a destination and describe what the class would do there, explain how the trip would suit people with different interests, and show that it can be done on a small budget.\n\nWrite your proposal.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "proposal",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-proposal",
+       "modelo": "**End-of-year trip: two days in Aldermere**\n\n**Introduction**\nThe discussions so far have divided the class into those who want culture, those who want fresh air and those who mainly want lunch. This proposal recommends a destination which can satisfy all three.\n\n**Where and what**\nAldermere is a small lakeside town an hour and a half away by train. On the first morning, we would explore the old quarter in teams, following a treasure hunt written in English by two volunteers from the class. The afternoon would be free for a boat trip or a visit to the castle. We would spend the night at the youth hostel, where there is a kitchen large enough for us to cook together. On the second day, a guided walk around the lake would bring us back in time for the four o'clock train.\n\n**Something for everyone**\nThe castle and its library would appeal to those keen on history, while the lake offers swimming and rowing. Anyone who prefers to do very little can do it beautifully on the shore. As the walk is flat, nobody would be excluded.\n\n**Cost**\nWe have raised €900 for eighteen people, or €50 each. Group train tickets come to €16 per person, the hostel charges €22 and food for our shared dinner should cost no more than €7. This would leave €5 each towards the boat or the castle.\n\n**Conclusion**\nAldermere is near, affordable and varied. If the class approves, I am willing to make the bookings this week, while the group discount is still available.",
+       "notas": [
+        "A conta fecha: 900 dividido por 18 dá 50, e 16 + 22 + 7 + 5 = 50. Confira a soma antes de entregar.",
+        "As divergências da turma viram estrutura: três grupos na introdução, atendidos na seção 'Something for everyone'.",
+        "O programa é narrado por período do dia, com 'would' constante, e o leitor visualiza a viagem.",
+        "'can do it beautifully on the shore' traz humor leve aceitável entre colegas e professor.",
+        "A oferta de fazer as reservas e o prazo do desconto criam motivo para decidir logo."
+       ]
+      }
+     ]
+    },
+    {
+     "ctx": "You see this announcement in an English-language music magazine:\n\nWere you there?\n\n*We are looking for reviews of live concerts for our website. Tell us about a concert you have been to: the performers, the place and the audience. Was it better than listening to the same music at home, and would you go and see the performers again?*\n\nWrite your review.",
+     "itens": [
+      {
+       "tipo": "escrita",
+       "n": 1,
+       "genero": "review",
+       "min": 220,
+       "max": 260,
+       "tempo": 45,
+       "licao": "w-cae-review",
+       "modelo": "**The Rowan Street Quartet, Eastgate Swimming Baths**\n\nYou read that correctly. The pool was drained in the 1990s, and now the audience sits on cushions on the tiled floor while the musicians play from the edge of the deep end. It sounds like a joke. It also sounds wonderful.\n\nThe quartet, three sisters and a long-suffering cousin, play folk tunes from around the Baltic on two violins, a cello and an accordion. On their recordings they are polite and slightly chilly. In front of four hundred people they are another band entirely. They stamp, they shout to each other across the water that is no longer there, and halfway through the second half the eldest sister broke a string and turned the repair into a five-minute comedy.\n\nMuch of the pleasure came from the crowd. I had expected serious folk enthusiasts, and there were some, but there were also grandparents, toddlers and a whole rowing club. By the final number everyone was on their feet, which is no easy matter on a sloping floor.\n\nNot everything was perfect. Those at the shallow end saw little but the backs of heads, and the queue for the only bar was longer than some of the songs.\n\nCould I have stayed at home with the album? I tried that the following evening and turned it off after ten minutes: the notes were all there, but the evening was not. I have already bought a ticket for their return in May. Arrive early and head for the deep end.",
+       "notas": [
+        "O local inusitado abre o texto e continua útil até a última linha ('head for the deep end').",
+        "A comparação com a gravação aparece duas vezes, na descrição e na conclusão, porque é pergunta direta do anúncio.",
+        "Artistas, lugar e público têm cada um seu espaço. Falar só da música deixaria Content incompleto.",
+        "'the notes were all there, but the evening was not' responde à pergunta com economia e elipse.",
+        "Ritmo variado: frases de quatro palavras ao lado de períodos longos."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
